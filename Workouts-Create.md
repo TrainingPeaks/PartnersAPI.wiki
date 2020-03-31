@@ -1,0 +1,52 @@
+Allows a coach or athlete to plan workouts on an athlete’s calendar.
+
+* Resource endpoint: **/v1/workouts/plan**
+* HTTP Method: **POST**
+* OAuth Scope Required: **workouts:plan**
+* Input:
+    * The athlete id:  Required.
+    * The workout day: Required.
+      * The workout day can not be more than 7 days in the past or more than a year in the future.
+    * The workout type: Required.
+      * valid types: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other
+* Optional Object Properties:
+
+| Property             | Type   | Units                                           | Values      |  Notes     |
+|----------------------|--------|-------------------------------------------------|-------------|------------|                                                  
+| Title                | string |                                                 |             |            |
+| Description          | string |                                                 |             |            |
+| StartTimePlanned     | string | Date/Time                                       |             |            |
+| TotalTimePlanned     | double | Hours in decimal form. 2 hours, 30 minute = 2.5 |Max: 99:59:59|            |
+| DistancePlanned      | double | meters                                          |Max: 99999999|            |
+| TSSPlanned           | double |                                                 |Max: 9999    |            |
+| IFPlanned            | double |                                                 |Max: 5       |            |
+| CaloriesPlanned      | double | k/cals                                          |Max: 99999   |            |
+| EnergyPlanned        | double | kilojoules                                      |Max: 99999   |            |
+| ElevationGainPlanned | double | meters                                          |Max: 99999   |            |
+| Locked               | bool   |                                                 |             | Only available to coaches |
+| Hidden               | bool   |                                                 |             | Only available to coaches |
+| Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
+| Tags | string array | an array of tags for this workout | |
+
+See the [Workout](Workouts-Object) Object for more detail 
+
+Example:
+```
+Testing:
+https://api.sandbox.trainingpeaks.com/v1/workouts/plan
+
+Production:
+https://api.trainingpeaks.com/v1/workouts/plan
+```
+
+Example of how to format your data.
+
+``` json
+{
+   "AthleteId": "134129",
+   "Title": "Example Plan",
+   "WorkoutDay": "2017-06-26T12:40:13-06:00",
+   "TotalTimePlanned": "1",
+   "WorkoutType": "run"
+}
+```

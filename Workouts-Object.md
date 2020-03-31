@@ -1,0 +1,67 @@
+## Workout Object Properties
+
+### For Basic and Premium Athletes
+| Property | Type | Units | Notes |
+|----------|------|-------|--------------------|
+| AthleteId | int | | Unique athlete identifier
+| Completed | bool | | |
+| Description | string | | |
+| Distance | float | meters | |
+| DistancePlanned | float | meters | | 
+| Id | int | | Unique workout identifier
+| LastModifiedDate | datetime | | |
+| PreActivityComment | string | |
+| StartTime | datetime | local timezone | |
+| StartTimePlanned | datetime | local timezone | |
+| Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
+| Title | string | | |
+| TotalTime | float | decimal hours | |
+| TotalTimePlanned | float | decimal hours | |
+| WorkoutDay | datetime | local timezone | |
+| WorkoutFileFormats | string array | | an array of supported export formats for this workout |
+| WorkoutType | string | | swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other | 
+
+### Additional Properties For Premium Athletes
+| Property | Type | Units | Notes |
+|----------|------|-------|--------------------|
+| CadenceAverage | int | RPM/SPM | |
+| CadenceMaximum | int | RPM/SPM | |
+| Calories | int | kcals | |
+| CaloriesPlanned | int | kcals | |
+| ElevationAverage | float | meters | |
+| ElevationGain | float | meters | |
+| ElevationGainPlanned | float | meters | |
+| ElevationLoss | float | meters | |
+| ElevationMaximum | float | meters | |
+| ElevationMinimum | float | meters | |
+| Energy | float | kilojoules | |
+| EnergyPlanned | float | kilojoules | |
+| Feeling | int | scale of 0 to 10 |
+| HeartRateAverage | int | bpm | |
+| HeartRateMaximum | int | bpm | |
+| HeartRateMinimum | int | bpm | |
+| IF | float | | |
+| IFPlanned | float | | |
+| NormalizedPower | float | watts | |
+| NormalizedSpeed | float | m/s | |
+| PowerAverage | int | watts | |
+| PowerMaximum | int | watts | |
+| Rpe | int | Rated perceived exertion scale scale of 0 to 10| |
+| Tags | string array | an array of tags for this workout | |
+| TempAvg | float | celsius | |
+| TempMax | float | celsius | |
+| TempMin | float | celsius | |
+| TorqueAverage | float | Nm | |
+| TorqueMaixumum | float | Nm | |
+| TssActual | float | | |
+| TssCalculationMethod | String | | Undefined(or manual entry), Power, Running, Swimming, HeartRate, Trimps | 
+| TssPlanned | float | | |
+| VelocityAverage | float | m/s | |
+| VelocityMaximum | float | m/s | |
+| VelocityPlanned | float | m/s | |
+
+### Additional Properties For Coaches
+| Property | Type | Units | Notes |
+|----------|------|-------|--------------------|
+| Hidden | bool | | Only available to coaches |
+| Locked | bool | | Only available to coaches |

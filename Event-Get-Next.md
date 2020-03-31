@@ -1,0 +1,29 @@
+#### Endpoint:
+* Resource endpoint: **/v1/events/next**
+* HTTP Method: **GET**
+* OAuth Scope Required: **events:read**
+
+Example:
+```
+Testing:
+https://api.sandbox.trainingpeaks.com/v1/events/next
+
+Production:
+https://api.trainingpeaks.com/v1/events/next
+```
+
+Returns:
+
+An event object
+
+Example:
+```json
+{
+    "Id": 12345,
+    "AthleteId": 54321,
+    "EventDate": "2017-08-14T00:00:00",
+    "EventType": "Triathalon",
+    "Name": "Ironman Kona",
+    "Description": "Details about the event"
+}
+```

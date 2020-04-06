@@ -50,11 +50,11 @@
 * [**POST** v1/events](Event-Create)
 
 ## SCOPES
-* athleteprofile
+* athlete:profile
   * [**GET** v1/athlete/profile](Athlete-Get-profile)
   * [**GET** v1/athlete/zones](Athlete-Get-Zones)
   * [**GET** v1/athlete/zones/{zone type}](Athlete-Get-Zones-by-Type)
-* coachathletes
+* coach:athletes
   * [**GET** v1/coach/athletes](Coach-Get-Athletes)
   * [**GET** v1/coach/athletes/zones](Coach-Get-Athlete-Zones)
   * [**GET** v1/coach/athletes/zones/{zone type}](Coach-Get-Athlete-Zones-by-Type)
@@ -62,25 +62,25 @@
   * [**GET** v1/coach/assistants/{assistant id}](Coach-Get-Assistant)
   * [**GET** v1/coach/assistants/{assistant id}/athletes](Coach-Get-Assistant-Athletes)
   * [**GET** v1/coach/profile](Coach-Get-Profile)
-* eventswrite
+* events:write
   * [**POST** v1/events](Event-Create)
-* eventsread
+* events:read
   * [**GET** v1/events/next](Event-Get-Next)
   * [**GET** v1/events/{date}](Event-Get-By-Date)
-* filewrite
+* file:write
   * [**POST** v1/file](File-Upload)
-* metricsread
+* metrics:read
   * [**GET** v1/metrics/{metric id}](Metrics-Get)
   * [**GET** v1/metrics/{start date}/{end date}](Metrics-Get-By-Date-Range)
   * [**GET** v1/metrics/{athlete id}/{start date}/{end date}](Metrics-Get-Athlete-Metrics)
-* metricswrite
+* metrics:write
   * [**POST** v1/metrics](Metrics-Create)
-* workoutsplan
+* workouts:plan
   * [**POST** v1/workouts/plan](Workouts-Create)
   * [**PUT** v1/workouts/plan/{id}](Workouts-Update)
   * [**DELETE** v1/workouts/id/{id}](Workouts-Delete)
   * [**DELETE** v1/workouts/{athlete id}/id/{id}](Workouts-Delete-Athlete-Workouts-By-Id)
-* workoutsread
+* workouts:read
   * [**GET** v1/workouts/{athlete id}/{start date}/{end date}](Workouts-Get-Athlete-Workouts)
   * [**GET** v1/workouts/{start date}/{end date}](Workouts-Get)
   * [**GET** v1/workouts/changed?date={date}](Workouts-Get-Changed)
@@ -91,10 +91,10 @@
   * [**GET** v1/workouts/{athlete id}/id/{id}/meanmaxes](Workouts-Get-Athlete-Mean-Max-Data)
   * [**GET** v1/workouts/id/{id}/timeinzones](Workouts-Get-Time-in-Zones)
   * [**GET** v1/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
-* workoutswod
+* workouts:wod
   * [**GET** v1/workouts/wod/{date}](Workout-Of-The-Day-Get)
   * [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-DayStructured-Workout-File)
-* workoutsdetails
+* workouts:details
   * [**GET** v1/workouts/id/{id}/details](Workouts-Get-Details)
   * [**GET** v1/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
 

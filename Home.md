@@ -5,7 +5,7 @@
 The TrainingPeaks public API was designed to allow authenticated external third parties access to data in TrainingPeaks. To use the API you will need the application credentials given to you by TrainingPeaks. All requests to the API require a valid OAuth token, which identifies the application and the user account that the application is accessing data on behalf of.
 
 * [OAuth Documentation](OAuth)
-* [API Documentation](API-Endpints)
+* [API Documentation](API-Endpoints)
 * [TrainingPeaks Media Kit](Image-Assets)
 
 ## API Requests

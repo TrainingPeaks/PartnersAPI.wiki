@@ -31,9 +31,7 @@ To access resources on behalf of a user, your application needs to get explicit 
     
 2. If the user is not logged in, they will be asked to enter their username and password and upon successful login  the workflow will continue.
 
-3. The requested scopes will be granted in one of two ways depending on how TrainingPeaks has configured your client record.
-      - User (typical) - The user will be prompted with a screen to approve the scopes you application is requesting.
-      - Automatic - The grant will be automatic and require no user interaction.
+3. The requested scopes will be granted by the who will be prompted with a screen to approve the scopes you application is requesting.
 
 4. Once scopes are granted, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter. For example: http://example_site.com/access?code=ABC123. The authorization cod returned expires in 60 minutes or the next step will fail. **Important** the code passed to your application will be _url encoded_ and typically must be _url decoded_ before being passed in the next step.
 

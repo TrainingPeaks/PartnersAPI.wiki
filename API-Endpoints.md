@@ -30,7 +30,7 @@
 * [**GET** v1/workouts/changed?date={date}](Workouts-Get-Changed)
 * [**GET** v1/workouts/{athlete id}/changed?date={date}](Workouts-Get-Changed-For-Athlete)
 * [**GET** v1/workouts/wod/{date}](Workout-Of-The-Day-Get)
-* [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-DayStructured-Workout-File)
+* [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
 * [**POST** v1/workouts/plan](Workouts-Create)
 * [**PUT** v1/workouts/plan/{id}](Workouts-Update)
 * [**GET** v1/workouts/id/{id}](Workouts-Get-By-Id)

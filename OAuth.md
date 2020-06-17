@@ -78,6 +78,8 @@ Successful execution of this call is a HTTP 200 response containing the new acce
 ### Token Scopes
 Scopes that may be requested when obtaining an access token will be limited based on your application configuration assigned to you by TrainingPeaks. Attempting to request more scopes than allowed will result an HTTP 400 response and no token being issued.
 
+Scopes are not inclusive. For example `workouts:details` does not imply or include `workouts:read`.
+
 ### Tools
 * The Chrome plugin Postman will fail retrieving a OAuth token with a HTTP 400, Bad Request. The plugin does not send valid data to the endpoint. Using another utility such as curl or Fiddler will work.
 

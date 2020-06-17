@@ -50,6 +50,8 @@
 * [**POST** v1/events](Event-Create)
 
 ## SCOPES
+Note: Scopes are not inclusive. For example `workouts:details` does not imply or include `workouts:read`
+
 * athlete:profile
   * [**GET** v1/athlete/profile](Athlete-Get-profile)
   * [**GET** v1/athlete/zones](Athlete-Get-Zones)

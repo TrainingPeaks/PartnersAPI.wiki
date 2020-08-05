@@ -84,4 +84,4 @@ Scopes are not inclusive. For example `workouts:details` does not imply or inclu
 * The Chrome plugin Postman will fail retrieving a OAuth token with a HTTP 400, Bad Request. The plugin does not send valid data to the endpoint. Using another utility such as curl or Fiddler will work.
 
 ### Deauthorization
-If you need to deauthorize a user you can POST a request to the deautorize endpoint. Include the authorization header with the bearer token as you would with any other authenticated api request. 
+If you need to deauthorize a user you can POST a request to the deauthorize endpoint. Include the authorization header with the bearer token as you would with any other authenticated api request. 

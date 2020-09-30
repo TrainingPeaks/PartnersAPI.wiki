@@ -8,7 +8,7 @@ The following endpoints require the athlete to be premium. If not they will retu
 * `v1/workouts/{athleteId}/id/{workoutId}/meanmaxes`
 * `v1/workouts/{athleteId}/id/{workoutId}/timeinzones`
 * `vi/workouts/{athleteId}/id/{workoutId}/details`
-* `v1/workouts/plan` - must be a coach allowed to plan for the athlete or a premium athleted
+* `v1/workouts/plan` - must be a coach allowed to plan for the athlete or a premium athletes
 
 ### Restricted Data
 The following field values are not returned (will be null) for basic athletes for _any_ endpoint that returns workout data:

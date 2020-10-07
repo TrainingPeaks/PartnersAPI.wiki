@@ -6,7 +6,7 @@ Upload a new device file to a user account.
 
 Data structure with the following fields:
 * UploadClient: string, required. 
-  - String identifying the client uploading the file. Typically this would be your application or service.
+  - String identifying the client uploading the file. This is the name of your application or service.
 * Filename: string, required.
   - Original name of the file with file extension that identifies the type of file, such as "2014-05-19-15-07-22.fit"
   - The filename must not contain any of the following reserved characters: / \ ? % * : | " < > . or [space]

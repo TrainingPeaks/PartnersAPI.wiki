@@ -14,8 +14,10 @@ Data structure with the following fields:
   - **Base64** encoded file contents. GZipped files are supported to decrease size, especially for large XML format files.
 * WorkoutDay: DateTime, optional. 
   - Optional day of workout which overrides the date contained in the file.
+  - Format: yyyy-MM-dd or yyyy-MM-ddT00:00:00 (ISO 8601) 
 * StartTime: DateTime, optional. 
   - Optional start time of the workout which overrides the start time contained in the file.
+  - Format: yyyy-MM-dd HH:mm:ss or yyyy-MM-ddTHH:mm:ss (ISO 8601) 
 * SetWorkoutPublic: boolean, optional.
 * Title: string, optional. 
   - Optional title that will be used for the workout.
@@ -41,7 +43,9 @@ Example:
     "Data": "DhArAxU...",
     "Title": "Test Title",
     "Comment": "Test upload public API",
-    "Type": "Swim"
+    "Type": "Swim",
+    "WorkoutDay": "2020-01-31T00:00:00",
+    "StartTime": "2020-01-31T17:59:59"
 }
 ```
 Returns:

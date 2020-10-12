@@ -17,19 +17,19 @@ Date/time should be specified in ISO8601 format. ([wikipedia - ISO8601](https://
 ### When local date/time is passed as override
 (Local date/time is when time zone is not specified)  
 The information passed in WorkoutDay and StartTime will be what is displayed in TrainingPeaks UI.  
-Example:  
-Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
-In file upload body:  
-`{  
-   "UploadClient": "app_name",  
-   "Filename": "file_name.tcx",  
-   "Data": "encoded_content",  
-   "WorkoutDay": "2020-01-31",  
-   "StartTime": "2020-01-31T13:14:15"  
-}`  
-The result that athlete would see in TrainingPeaks UI will be  
-**Date: 2020-01-31**  
-**Start Time: 13:14:15 (01:14:15 PM)**  
+> **Example**:  
+> Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
+> In file upload body:  
+> `{  
+>    "UploadClient": "app_name",  
+>    "Filename": "file_name.tcx",  
+>    "Data": "encoded_content",  
+>    "WorkoutDay": "2020-01-31",  
+>    "StartTime": "2020-01-31T13:14:15"  
+> }`  
+> The result that athlete would see in TrainingPeaks UI will be  
+> **Date: 2020-01-31**  
+> **Start Time: 13:14:15 (01:14:15 PM)**  
 
 ### When date/time is passed with time zone
 WorkoutDay and StartTime will be both calculated based on time zone passed from Partner and the Athlete's time zone setting within TrainingPeaks.
@@ -38,16 +38,30 @@ When Partner application is using time zone to override the WorkoutDay and Start
 2. Based on step #1, our API will convert time to athlete's local time to store.
 3. When reading workout data, the athlete's local date/time will be displayed.
 
-Example:  
-Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
-In file upload body:  
-`{  
-   "UploadClient": "app_name",  
-   "Filename": "file_name.tcx",  
-   "Data": "encoded_content",  
-   "WorkoutDay": "2020-01-31",  
-   "StartTime": "2020-01-31T13:14:15+08:00"  
-}`  
-The result that athlete would see in TrainingPeaks UI will be  
-**Date: 2020-01-31**  
-**Start Time: 23:14:15 (11:14:15 PM)**  
+> **Example with time zone #1**:  
+> Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
+> In file upload body:  
+> `{  
+>    "UploadClient": "app_name",  
+>    "Filename": "file_name.tcx",  
+>    "Data": "encoded_content",  
+>    "WorkoutDay": "2020-01-31",  
+>    "StartTime": "2020-01-31T13:14:15+08:00"  
+> }`  
+> The result that athlete would see in TrainingPeaks UI will be  
+> **Date: 2020-01-31**  
+> **Start Time: 23:14:15 (11:14:15 PM)**  
+
+> **Example with time zone #2**:  
+> Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
+> In file upload body:  
+> `{  
+>    "UploadClient": "app_name",  
+>    "Filename": "file_name.tcx",  
+>    "Data": "encoded_content",  
+>    "WorkoutDay": "2020-01-31",  
+>    "StartTime": "2020-01-31T13:14:15-06:00"  
+> }`  
+> The result that athlete would see in TrainingPeaks UI will be  
+> **Date: 2020-01-31**  
+> **Start Time: 13:14:15 (01:14:15 PM)**  

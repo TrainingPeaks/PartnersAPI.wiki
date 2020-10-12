@@ -18,7 +18,7 @@ Date/time should be specified in ISO8601 format. ([wikipedia - ISO8601](https://
 (Local date/time is when time zone is not specified)  
 The information passed in WorkoutDay and StartTime will be what is displayed in TrainingPeaks UI.  
 Example:  
-Athlete's time zone setting: _**Amercica/Denver (GMT-06)**_  
+Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
 In file upload body:  
 `{  
    "UploadClient": "app_name",  
@@ -39,7 +39,7 @@ When Partner application is using time zone to override the WorkoutDay and Start
 3. When reading workout data, the athlete's local date/time will be displayed.
 
 Example:  
-Athlete's time zone setting: _**Amercica/Denver (GMT-06)**_  
+Athlete's time zone setting: _Amercica/Denver (GMT-06)_  
 In file upload body:  
 `{  
    "UploadClient": "app_name",  

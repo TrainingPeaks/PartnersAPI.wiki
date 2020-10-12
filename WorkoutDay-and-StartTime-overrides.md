@@ -1,0 +1,27 @@
+For file upload, partners have several options for WorkoutDay and StartTime. 
+
+1. Use WorkoutDay and StartTime within the upload file.
+2. Use WorkoutDay and StartTime override with local date/time.
+3. Use WorkoutDay and StartTime override with timezone specified.
+
+### DateTime Basics and Format
+Date/time should be specified in ISO8601 format. ([wikipedia - ISO8601](https://en.wikipedia.org/wiki/ISO_8601))
+* Example for WorkoutDay
+  * 2020-01-31
+  * 2020-01-31T00:00:00
+  * 2020-01-31T00:00:00-06:00
+* Example for StartTime
+  * 2020-01-31T13:59:59
+  * 2020-01-31T13:59:59-06:00
+
+### When local date/time is passed as override
+(Local date/time is when time zone is not specified)  
+The information passed in WorkoutDay and StartTime will be what is displayed in TrainingPeaks UI.
+
+### When date/time is passed with time zone
+WorkoutDay and StartTime will be both calculated based on time zone passed from Partner and the Athlete's time zone setting within TrainingPeaks.
+When Partner application is using time zone to override the WorkoutDay and StartTime, 
+1. Time zone information is compared with athlete's time zone.
+2. Based on step #1, our API will convert time to athlete's local time to store.
+3. When reading workout data, the athlete's local date/time will be displayed.
+

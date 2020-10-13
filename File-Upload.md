@@ -24,7 +24,8 @@ Data structure with the following fields:
 * Comment: string, optional.
   - Optional comment that will be added to the workout.
 * Type: string, optional, case insensitive. 
-  - Optional sport type that the workout will be set to. When not provided, the type will be read from the file data. Supported types are: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other.
+  - Optional sport type that the workout will be set to. When not provided, the type will be read from the file data. Supported types are: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other.  
+Please reference additional information on [WorkoutDay and StartTime override](https://github.com/TrainingPeaks/PartnersAPI/wiki/WorkoutDay-and-StartTime-overrides)
 
 Example:
 ```

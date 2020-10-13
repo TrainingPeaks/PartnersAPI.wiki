@@ -86,7 +86,7 @@ Example:
     "TssCalculationMethod": "Power",
     "VelocityAverage": 8.850000381469727,
     "VelocityMaximum": 19.80699920654297,
-    "WorkoutDay": "2014-04-15T00:00:00-06:00",
+    "WorkoutDay": "2014-04-15T00:00:00",
     "WorkoutType": "Bike"
   }
 ]

@@ -10,3 +10,5 @@
   * [Metrics](Metrics-Object)
   * [Workouts](Workouts-Object)
   * [WorkoutStructure](Workout-Structure-Object)
+
+* [Support Request](https://api.trainingpeaks.com/support/request)

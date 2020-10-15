@@ -1,4 +1,5 @@
 [Home](Home)
 -- [Endpoints](Api-Endpoints)
 -- [OAuth](OAuth)
--- [Media Kit](Image-Assets)
+-- [Media Kit](https://www.trainingpeaks.com/media/)
+-- [Support Request](https://api.trainingpeaks.com/support/request)

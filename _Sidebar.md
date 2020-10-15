@@ -11,4 +11,4 @@
   * [Workouts](Workouts-Object)
   * [WorkoutStructure](Workout-Structure-Object)
 
-* [Support Request](https://api.trainingpeaks.com/support/request)
+* [Contact us](Contact-API-Partnerships-Team)

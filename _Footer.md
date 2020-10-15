@@ -2,4 +2,4 @@
 -- [Endpoints](Api-Endpoints)
 -- [OAuth](OAuth)
 -- [Media Kit](https://www.trainingpeaks.com/media/)
--- [Support Request](https://api.trainingpeaks.com/support/request)
+-- [Contact us](Contact-API-Partnerships-Team)

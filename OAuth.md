@@ -33,7 +33,7 @@ To access resources on behalf of a user, your application needs to get explicit 
 
 3. The requested scopes will be granted by the who will be prompted with a screen to approve the scopes you application is requesting.
 
-4. Once scopes are granted, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter. For example: http://example_site.com/access?code=ABC123. The authorization cod returned expires in 60 minutes or the next step will fail. **Important** the code passed to your application will be _url encoded_ and typically must be _url decoded_ before being passed in the next step.
+4. Once scopes are granted, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter. For example: http://example_site.com/access?code=ABC123. The authorization code returned expires in 60 minutes or the next step will fail. **Important** the code passed to your application will be _url encoded_ and typically must be _url decoded_ before being passed in the next step.
 
 5. Last step is for your application to exchange the authorization code for access and refresh tokens.
 The application must make an HTTPS POST the token URL passing the following `application/x-www-form-urlencoded` parameters:

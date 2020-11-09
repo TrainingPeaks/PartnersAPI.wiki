@@ -20,6 +20,7 @@
 | WorkoutDay | datetime | local timezone | |
 | WorkoutFileFormats | string array | | an array of supported export formats for this workout |
 | WorkoutType | string | | swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other | 
+| Url | string | | direct url link to the workout. If opened in mobile device with TrainingPeaks app, workout should be opened in the app. | 
 
 ### Additional Properties For Premium Athletes
 | Property | Type | Units | Notes |

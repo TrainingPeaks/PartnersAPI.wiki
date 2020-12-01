@@ -85,7 +85,7 @@ Scopes are not inclusive. For example `workouts:details` does not imply or inclu
 
 ### Creating test users in sandbox
 * To create a new athlete, please go to https://home.sandbox.trainingpeaks.com/signup?partner={clientIdentifier}
-* To create a new coach, please go to https://home.sandbox.trainingpeaks.com/coach/signup?partner={clientIdentifier}
+* To create a new coach, please go to https://home.sandbox.trainingpeaks.com/coach/signup?partner={clientIdentifier}  
 Our sandbox environment will be refreshed over the weekend, so please be aware that the accounts created in sandbox will be removed at the same time. 
 
 ### Deauthorization

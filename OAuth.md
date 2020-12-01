@@ -84,9 +84,9 @@ Scopes are not inclusive. For example `workouts:details` does not imply or inclu
 * The Chrome plugin Postman will fail retrieving a OAuth token with a HTTP 400, Bad Request. The plugin does not send valid data to the endpoint. Using another utility such as curl or Fiddler will work.
 
 ### Creating test users in sandbox
+Our sandbox environment will be refreshed over the weekend, so please be aware that the accounts created in sandbox will be removed at the same time.  
 * To create a new athlete, please go to https://home.sandbox.trainingpeaks.com/signup?partner={clientIdentifier}
 * To create a new coach, please go to https://home.sandbox.trainingpeaks.com/coach/signup?partner={clientIdentifier}  
-Our sandbox environment will be refreshed over the weekend, so please be aware that the accounts created in sandbox will be removed at the same time. 
 
 ### Deauthorization
 If you need to deauthorize a user you can POST a request to the deauthorize endpoint. Include the authorization header with the bearer token as you would with any other authenticated api request. 

@@ -9,7 +9,7 @@
 Example:
 ``` json
 {
-    "Build": "1.0.0.2502 fd0c466fc Debug",
-    "Version": "1.0.0.2502"
+    "Version": "2.0.1234.0",
+    "Build": "2.0.1234 1abcd2345 Release"
 }
 ```

@@ -95,7 +95,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v1/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
 * workouts:wod
   * [**GET** v1/workouts/wod/{date}](Workout-Of-The-Day-Get)
-  * [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-DayStructured-Workout-File)
+  * [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
 * workouts:details
   * [**GET** v1/workouts/id/{id}/details](Workouts-Get-Details)
   * [**GET** v1/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)

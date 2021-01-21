@@ -91,3 +91,13 @@ Example:
   }
 ]
 ```
+Potential Status Codes:  
+| Status Code | Description
+| --- | ---
+| 200 | OK - Success
+| 400 | Bad request or No workouts in  the file
+| 415 | Unsupported Media Type
+| 422 | Not processable - Duplicate of the file already uploaded
+| 500 | Internal Server Error
+| 501 | Not Implemented - File contains too many workouts
+

@@ -27,7 +27,7 @@ To access resources on behalf of a user, your application needs to get explicit 
     | `response_type` | Must have the value `code` to obtain the authorization code |
     | `client_id` | Unique application identifier obtained from TrainingPeaks |
     | `scope` | _Space delimited list_ of permissions requested (see API documentation required scopes for method calls). You cannot request more scopes than your client has been allowed. If you do the `authorize` request will succeed, but the `token` request will fail with `invalid_grant`. |
-    | `redirect_uri` | URI where to redirect the user after permission is granted. This URI must match one of the URI prefixes defined when setting up API access |
+    | `redirect_uri` | URI where to redirect the user after permission is granted. |
     
 2. If the user is not logged in, they will be asked to enter their username and password and upon successful login  the workflow will continue.
 

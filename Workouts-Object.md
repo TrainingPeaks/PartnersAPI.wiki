@@ -3,7 +3,7 @@
 ### For Basic and Premium Athletes
 | Property | Type | Units | Notes |
 |----------|------|-------|--------------------|
-| AthleteId | int | | Unique athlete identifier
+| AthleteId | int | | Unique athlete identifier |
 | Completed | bool | | |
 | Description | string | | |
 | Distance | float | meters | |
@@ -14,7 +14,7 @@
 | StartTime | datetime | local timezone | |
 | StartTimePlanned | datetime | local timezone | |
 | Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
-| Title | string | | |
+| Title | string | | Max of 500 characters |
 | TotalTime | float | decimal hours | |
 | TotalTimePlanned | float | decimal hours | |
 | WorkoutDay | datetime | local timezone | |

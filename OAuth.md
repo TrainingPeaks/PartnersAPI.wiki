@@ -28,14 +28,16 @@ To access resources on behalf of a user, your application needs to get explicit 
     | `client_id` | Unique application identifier obtained from TrainingPeaks |
     | `scope` | _Space delimited list_ of permissions requested (see API documentation required scopes for method calls). You cannot request more scopes than your client has been allowed. If you do the `authorize` request will succeed, but the `token` request will fail with `invalid_grant`. |
     | `redirect_uri` | URI where to redirect the user after permission is granted. |  
-For example: 
-```
-client_id: my_client_identifier  
-scope: workouts:read athlete:profile
-redirect_uri: https://test_url.com/callback  
+    ``` http
+    For example, if your oauth information is below:  
+    client_id: my_client_identifier    
+    scopes: workouts:read athlete:profile  
+    redirect_uri: https://test_url.com/callback  
 
-GET https://oauth.sandbox.trainingpeaks.com/OAuth/Authorize?response_type=code&client_id=my_client_identifier&scope=workouts%3Aread%20athlete%3Aprofile&redirect_uri=https%3A%2F%2Ftest_url.com%2Fcallback
-```
+    GET request to the authorize endpoint should look like:  
+    
+    GET https://oauth.sandbox.trainingpeaks.com/OAuth/Authorize?response_type=code&client_id=my_client_identifier&scope=workouts%3Aread%20athlete%3Aprofile&redirect_uri=https%3A%2F%2Ftest_url.com%2Fcallback 
+    ```
     
 2. If the user is not logged in, they will be asked to enter their username and password and upon successful login  the workflow will continue.
 

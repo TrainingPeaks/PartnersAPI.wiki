@@ -30,6 +30,10 @@ To access resources on behalf of a user, your application needs to get explicit 
     | `redirect_uri` | URI where to redirect the user after permission is granted. |  
 For example: 
 ```
+client_id: my_client_identifier  
+scope: workouts:read athlete:profile
+redirect_uri: https://test_url.com/callback  
+
 GET https://oauth.sandbox.trainingpeaks.com/OAuth/Authorize?response_type=code&client_id=my_client_identifier&scope=workouts%3Aread%20athlete%3Aprofile&redirect_uri=https%3A%2F%2Ftest_url.com%2Fcallback
 ```
     

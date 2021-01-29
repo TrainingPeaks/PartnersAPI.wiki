@@ -20,14 +20,18 @@ There are many [OAuth2 client libraries](http://oauth.net/2/) available for you 
 ## Authenticating Your Application on Behalf of a User
 To access resources on behalf of a user, your application needs to get explicit permission from the user via a 3-legged authentication flow:
 
-1. The user should be redirected to the TrainingPeaks authentication page with the following as `application/x-www-form-urlencoded` parameters. We recommend passing the encode parameters on the URL so if the user is not logged in they will be redirected and the parameters will be carried along:
+1. Make GET request to authorize endpoint with following parameters.  Each of the parameter values should be urlencoded.  The user should be redirected to the TrainingPeaks authentication flow.
 
     | Parameter | Value |
     | :-- | -- |
     | `response_type` | Must have the value `code` to obtain the authorization code |
     | `client_id` | Unique application identifier obtained from TrainingPeaks |
     | `scope` | _Space delimited list_ of permissions requested (see API documentation required scopes for method calls). You cannot request more scopes than your client has been allowed. If you do the `authorize` request will succeed, but the `token` request will fail with `invalid_grant`. |
-    | `redirect_uri` | URI where to redirect the user after permission is granted. |
+    | `redirect_uri` | URI where to redirect the user after permission is granted. |  
+For example: 
+```
+GET https://oauth.sandbox.trainingpeaks.com/OAuth/Authorize?response_type=code&client_id=my_client_identifier&scope=workouts%3Aread%20athlete%3Aprofile&redirect_uri=https%3A%2F%2Ftest_url.com%2Fcallback
+```
     
 2. If the user is not logged in, they will be asked to enter their username and password and upon successful login  the workflow will continue.
 

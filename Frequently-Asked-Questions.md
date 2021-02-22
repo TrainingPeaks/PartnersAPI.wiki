@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 ### How to request access to Partners API?
 > Please use [this form](https://api.trainingpeaks.com/request-access) to contact us. We will personally evaluate each requests and we will get back to you as soon as we are able to.  At this time, we are not accepting any API requests for personal use. 
  

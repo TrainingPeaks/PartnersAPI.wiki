@@ -11,6 +11,9 @@
 ### Why is the data in sandbox different from production?
 > We refresh sandbox environment weekly over the weekend from production.  All modifications made during the week will only be in the environment you are modifying in.  
 
+### How can I create test account in Sandbox? 
+Please refer to [this wiki section](https://www.coloradorealtors.com/market-trends/regional-and-statewide-statistics/)
+
 ### How to get structured workout for the planned workouts?
 > Getting a structured workout for a planned workout is a 2 steps process.
 > 1. Get upcoming workout using [WOD endpoint](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-GetThis). This will give most of the information about the planned workout, except for structured workout. Returning object is based on [workout object](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Object).  In the response array, you fill find WorkoutFileFormats property. Based on the type of workouts, this will be dynamically generated. Current options for WorkoutFileFormats are fit, erg, mrc, zwo, and json.

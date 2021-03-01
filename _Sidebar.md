@@ -11,4 +11,5 @@
   * [Workouts](Workouts-Object)
   * [WorkoutStructure](Workout-Structure-Object)
 
+* [FAQ](Frequently-Asked-Questions)
 * [Contact us](Contact-API-Partnerships-Team)

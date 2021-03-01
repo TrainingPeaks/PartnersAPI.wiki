@@ -2,4 +2,5 @@
 -- [Endpoints](Api-Endpoints)
 -- [OAuth](OAuth)
 -- [Media Kit](https://www.trainingpeaks.com/media/)
+-- [FAQ](Frequently-Asked-Questions)
 -- [Contact us](Contact-API-Partnerships-Team)

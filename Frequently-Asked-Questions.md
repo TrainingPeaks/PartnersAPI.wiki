@@ -24,3 +24,15 @@
 > - Athlete needs to be premium athlete. Please see [Premium vs Basic Athlete](https://github.com/TrainingPeaks/PartnersAPI/wiki/Premium-vs-Basic-Athlete).  If the athlete is not premium athlete, you will get status code 403.
 > - The workouts needs to be completed workouts. If not, you will get status code 204.
 > - The workouts needs to have associated workout file uploaded. If not, you will get status code 204.  In order to confirm this, open up TrainingPeaks UI, and open up the workout in calendar. If you see "Upload" button, there are no file(s) associated.  If you see "Files" button, there are workout file(s) associated with the workout. 
+
+### Authorizing as a Coach, and getting "_App Name_ is requesting access for an athlete account and you have logged in with a coach account. Please log in with an athlete account to continue."
+> In order for coach accounts to be able to successfully authorize in Oauth process
+> - Your application needs to have coach:athletes scope access granted by TrainingPeaks.
+> - In oauth flow, coach:athletes scope needs to be included, and athlete:profile needs to be excluded from scopes requested for authorization.
+
+### Authorizing as an Athlete, and getting "_App Name_ is requesting access for a coach account and you have logged in with an athlete account. Please log in with a coach account to continue."
+> In order for athlete accounts to be able to successfully authorize in Oauth process
+> - In oauth flow, coach:athletes scope needs to be excluded from scopes requested for authorization.
+
+### While authorizing, getting "Requesting access to both coach and athletes accounts is not allowed at this time. Please contact _App Name_ to resolve this issue."
+> Please make sure that only athlete:profile or coach:athletes are included in scopes requested for authorization.  NOT BOTH. 

@@ -19,6 +19,17 @@
 > 1. Get upcoming workout using [WOD endpoint](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-GetThis). This will give most of the information about the planned workout, except for structured workout. Returning object is based on [workout object](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Object).  In the response array, you fill find WorkoutFileFormats property. Based on the type of workouts, this will be dynamically generated. Current options for WorkoutFileFormats are fit, erg, mrc, zwo, and json.
 > 2. Based on the file format, and workout id, call [get workout file](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-Structured-Workout-FileThis). This will only contain the structured workout in requested format.
 
+### Why is GET call for workouts not returning descriptions field?
+> For some of the GET calls that return [workout object](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Object), please add `includeDescription=true` to the query string of the GET request.
+> Following endpoints have option to include description field
+> * [/v1/workouts/{start date}/{end date}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get)
+> * [/v1/workouts/{athleteId}/{start date}/{end date}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Athlete-Workouts)
+> * [/v1/workouts/{athlete_id}/changed](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Changed-For-Athlete)
+> * [/v1/workouts/changes](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Changed)
+> * [/v1/workouts/id/{id}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-By-Id)
+> * [/v1/workouts/{athleteId}/id/{id}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Athlete-Workouts-By-Id)
+> * [/v1/workouts/wod/](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-Get)
+
 ### Why is /workouts/details not returning anything?
 > In order for getting /workouts/details to return, it needs to satisfy following condition.
 > - Athlete needs to be premium athlete. Please see [Premium vs Basic Athlete](https://github.com/TrainingPeaks/PartnersAPI/wiki/Premium-vs-Basic-Athlete).  If the athlete is not premium athlete, you will get status code 403.

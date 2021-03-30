@@ -12,7 +12,7 @@
 > We refresh sandbox environment weekly over the weekend from production.  All modifications made during the week will only be in the environment you are modifying in.  
 
 ### How can I create test account in Sandbox? 
-> Please refer to [this wiki section](https://www.coloradorealtors.com/market-trends/regional-and-statewide-statistics/)
+> Please refer to [this wiki section](https://github.com/TrainingPeaks/PartnersAPI/wiki/OAuth#creating-test-users-in-sandbox)
 
 ### How to get structured workout for the planned workouts?
 > Getting a structured workout for a planned workout is a 2 steps process.

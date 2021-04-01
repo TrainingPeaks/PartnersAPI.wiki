@@ -22,7 +22,7 @@ Data structure with the following fields:
 * Title: string, optional. 
   - Optional title that will be used for the workout.
 * Comment: string, optional.
-  - Optional comment that will be added to the workout.
+  - Optional comment that will be added to the workout as Post-Activity Comments.
 * Type: string, optional, case insensitive. 
   - Optional sport type that the workout will be set to. When not provided, the type will be read from the file data. Supported types are: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other.  
 

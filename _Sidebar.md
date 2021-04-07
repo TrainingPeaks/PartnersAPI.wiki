@@ -3,7 +3,7 @@
   * [Premium vs. Basic Athlete](Premium-vs-Basic-Athlete)
 * [OAuth](OAuth)
 * [Response Codes](API-Response-Codes)
-* [Images and Style Guide](https://www.trainingpeaks.com/media/)
+* [Images and Style Guide](Image-Assets)
 
 * Objects
   * [Events](Event-Object)

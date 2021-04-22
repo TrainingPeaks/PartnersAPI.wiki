@@ -17,6 +17,7 @@ Host: api.sandbox.trainingpeaks.com
 Content-Type: application/json
 Authorization: Bearer gAAAAMYien...
 Accept: application/json
+User-Agent: [Name of your application or client_identifier]/[version number]
 ```
 
 *Note the space between Bearer and the token.*

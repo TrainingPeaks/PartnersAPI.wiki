@@ -91,7 +91,7 @@ Scopes that may be requested when obtaining an access token will be limited base
 Scopes are not inclusive. For example `workouts:details` does not imply or include `workouts:read`.
 
 ### Tools
-* The Chrome plugin Postman will fail retrieving a OAuth token with a HTTP 400, Bad Request. The plugin does not send valid data to the endpoint. Using another utility such as curl or Fiddler will work.
+* Postman will fail retrieving a OAuth token with a HTTP 400, Bad Request. The plugin does not send valid data to the endpoint. Using another utility such as curl or Fiddler will work.
 
 ### Creating test users in sandbox
 Our sandbox environment will be refreshed over the weekend, so please be aware that the accounts created in sandbox will be removed at the same time.  

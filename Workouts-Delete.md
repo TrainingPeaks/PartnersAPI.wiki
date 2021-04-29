@@ -2,7 +2,7 @@ Allows an athlete to delete any future workout that is not completed from their 
 
 * Resource endpoint: **/v1/workouts/id/{id}**
 * HTTP Method: **DELETE**
-* OAuth Scope Required: **workouts:plan**
+* OAuth Scope Required: **workouts:read AND workouts:plan**
 * Input:
     * The workout id: Required.
     

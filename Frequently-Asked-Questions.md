@@ -14,6 +14,12 @@
 ### How can I create test account in Sandbox? 
 > Please refer to [this wiki section](https://github.com/TrainingPeaks/PartnersAPI/wiki/OAuth#creating-test-users-in-sandbox)
 
+### How can I associate my coach account to athletes? 
+> Please refer to [this Help page](https://help.trainingpeaks.com/hc/en-us/articles/204072554-How-do-I-add-an-Athlete-to-my-Coach-Account-)
+
+### How can I associate my athlete account to a coach? 
+> Please refer to [this Help page](https://help.trainingpeaks.com/hc/en-us/articles/204072334-Connect-with-your-Coach)
+
 ### How to get structured workout for the planned workouts?
 > Getting a structured workout for a planned workout is a 2 steps process.
 > 1. Get upcoming workout using [WOD endpoint](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-GetThis). This will give most of the information about the planned workout, except for structured workout. Returning object is based on [workout object](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Object).  In the response array, you fill find WorkoutFileFormats property. Based on the type of workouts, this will be dynamically generated. Current options for WorkoutFileFormats are fit, erg, mrc, zwo, and json.

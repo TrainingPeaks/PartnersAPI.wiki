@@ -7,6 +7,7 @@ Allows a coach or athlete to plan events on an athlete’s calendar.
     * The athlete id:  Required.
     * The event day: Required.
     * The event type: Required.
+    * The name: Required.
 
 Example:
 ```

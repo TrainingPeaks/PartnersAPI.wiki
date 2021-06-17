@@ -5,7 +5,7 @@
 > Please use [this form](https://api.trainingpeaks.com/support/request) to contact us, and we will get back to you as soon as we are able to.
 
 ### How do I get my API credentials to production?
-> Once you have completed development using our UAT environment, please contact us in [this form](https://api.trainingpeaks.com/support/request).  We will promote your credentials after validating the data.  Please see [this page](https://github.com/TrainingPeaks/PartnersAPI/wiki/Pre-Production-Validation) to see what we validate.
+> Once you have completed development using our UAT environment, please contact us in [this form](https://api.trainingpeaks.com/support/request).  We will promote your credentials after validating the data.  Please see [this page](https://github.com/TrainingPeaks/PartnersAPI/wiki/Pre-Production-Validation) to see what we validate.  
 > In order to point to production system, please refer to our [oauth page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems) and [endpoint page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems).
 
 ### Why is the data in sandbox different from production?

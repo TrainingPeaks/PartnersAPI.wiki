@@ -35,19 +35,4 @@ System URL
   - https://api.trainingpeaks.com
 
 ## API Responses
-The API will respond to requests using HTTP status codes. Below are some common status codes your application may receive:
-
-* **2XX** - Status codes in the 200 range denote success.
-  * A status of 200 (OK) is typical, but the documentation for each endpoint may specify other successful status codes in this range.
-* **302** - Object moved.
-  * Typically returned by the API if your request is made over an insecure HTTP connection.
-* **4XX** - Status codes in the 400 range denote client errors. Common responses include:
-* **400** - Bad request - bad or missing data was passed to the endpoint.
-* **401** - Unauthorized - bad, expired or missing authorization header.
-* **405** - Method not allowed
-* **500** - Server Error.
-  * If a status code 500 is returned there was an error on the server processing your request. Server errors are recorded and the servers are monitored for errors.
-* **503** - Service Unavailable.
-  * If you receive a status code of 503 our system is temporarily unavailable, most likely for system maintenance. You should retry your request later.
-
-For more information see the [HTTP RFC for HTTP status codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).
+The API will respond to requests using HTTP status codes. Please refer to [API Response Codes](https://github.com/TrainingPeaks/PartnersAPI/wiki/API-Response-Codes)

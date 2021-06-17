@@ -1,3 +1,5 @@
+This page outlines what we will be validating before your API credentials are promoted to production.
+
 ## General validation
 * Access granted users and their scopes used
 * Unused scopes

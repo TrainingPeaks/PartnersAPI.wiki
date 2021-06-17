@@ -1,6 +1,7 @@
 | Status Codes             | Reason                                               | 
 |--------------------------|------------------------------------------------------|
 | 200 Ok                   | Success.          |                                           
+| 201 Created | Successfully created. |                                           
 | 302 Object moved | Typically returned by the API if your request is made over an insecure HTTP connection.|
 | 400 Bad Request | One or more of the required fields are missing or incorrect. Inspect the return value for the list of errors.|
 | 401 Unauthorized | Bad, expired or missing authorization header.| 

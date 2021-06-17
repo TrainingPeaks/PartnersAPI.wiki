@@ -1,4 +1,5 @@
-This page outlines what we validate before promoting your API credentials to production.
+This page outlines what we validate before promoting your API credentials to production.  
+We validate integration to make sure we are providing best experience for your customers. Validation also assures us that we can communicate with you effectively based on which API endpoints you are using.   
 
 ## General validation
 * Access granted users and their scopes used

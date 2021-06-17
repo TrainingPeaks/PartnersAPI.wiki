@@ -2,7 +2,7 @@
 * [Endpoints](API-Endpoints)
   * [Premium vs. Basic Athlete](Premium-vs-Basic-Athlete)
 * [OAuth](OAuth)
-* [Response Codes](API-Response-Codes)
+* [API Response Codes](API-Response-Codes)
 * [Images and Style Guide](Image-Assets)
 
 * Objects

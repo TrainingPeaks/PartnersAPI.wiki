@@ -1,4 +1,4 @@
-This page outlines what we will be validating before your API credentials are promoted to production.
+This page outlines what we validate before promoting your API credentials to production.
 
 ## General validation
 * Access granted users and their scopes used

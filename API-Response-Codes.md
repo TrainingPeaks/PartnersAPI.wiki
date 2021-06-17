@@ -10,4 +10,6 @@
 | 422 Unprocessable Entity | The uploaded file has already been uploaded to the athlete's account.|
 | 500 Server Error | There was an error on the server processing your request. Server errors are recorded and the servers are monitored for errors. |
 | 501 Not Implemented | |
-| 503 Service Unavailable  | The server is currently unavailable. It is either overloaded or down for maintenance. Generally, this is a temporary state.|
+| 503 Service Unavailable  | The server is currently unavailable. It is either overloaded or down for maintenance. Generally, this is a temporary state.  You should retry your request later.|  
+
+For more information see the [HTTP RFC for HTTP status codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).

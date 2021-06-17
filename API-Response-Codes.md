@@ -8,5 +8,6 @@
 | 405 Method Not Allowed | |
 | 415 Unsupported Media Type | The uploaded file could not be understood. Supported file types are .FIT, .TCX, and .PWX. |
 | 422 Unprocessable Entity | The uploaded file has already been uploaded to the athlete's account.|
+| 500 Server Error | There was an error on the server processing your request. Server errors are recorded and the servers are monitored for errors. |
 | 501 Not Implemented | |
 | 503 Service Unavailable  | The server is currently unavailable. It is either overloaded or down for maintenance. Generally, this is a temporary state.|

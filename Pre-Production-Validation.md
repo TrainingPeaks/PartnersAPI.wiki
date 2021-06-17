@@ -3,7 +3,7 @@ This page outlines what we will be validating before your API credentials are pr
 ## General validation
 * Access granted users and their scopes used
 * Unused scopes
-* User-Agent setup (https://github.com/TrainingPeaks/PartnersAPI/wiki#api-requests)
+* User-Agent header (https://github.com/TrainingPeaks/PartnersAPI/wiki#api-requests)
 * Successful API requests
 
 ## events:write validation

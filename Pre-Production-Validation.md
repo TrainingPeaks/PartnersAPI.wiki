@@ -2,6 +2,8 @@ This page outlines what we validate before promoting your API credentials to pro
 
 We validate integration to make sure we are providing best experience for your customers. Validation also assures us that we can communicate with you effectively based on which API endpoints you are using.   
 
+_*Please note that we may ask you to re-test your application, as your test data in sandbox environment is overwritten each weekend._
+
 ## General validation
 * Access granted users and their scopes used
 * Unused scopes

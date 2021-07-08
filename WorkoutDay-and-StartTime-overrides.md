@@ -74,4 +74,4 @@ The result that athlete would see in TrainingPeaks UI will be
 
 #### (Only for .fit files) Virtual Activity flag.
 If the workout is virtual activity, set the sub sport to VirtualActivity.
-By doing so, we will not try to calculate workout date/time based on the timestamp in the .fit file and athlete's timezone settings in TrainingPeaks.
+When the sub sport is set to VirtualActivity, we will ignore the GPS information in the fit file from calculating the workout date/time.

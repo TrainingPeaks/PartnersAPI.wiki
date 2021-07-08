@@ -71,3 +71,7 @@ In file upload body:
 The result that athlete would see in TrainingPeaks UI will be  
 **Date: 2020-01-31**  
 **Start Time: 13:14:15 (01:14:15 PM)**  
+
+#### (Only for .fit files) Virtual Activity flag.
+If the workout is virtual activity, set the sub sport to VirtualActivity.
+By doing so, we will not try to calculate workout date/time based on the timestamp in the .fit file and athlete's timezone settings in TrainingPeaks.

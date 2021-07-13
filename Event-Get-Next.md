@@ -25,6 +25,28 @@ Example:
     "EventType": "Triathalon",
     "Name": "Ironman Kona",
     "Description": "Details about the event",
-    "WorkoutIds": [98765, 98766, 98767]
+    "WorkoutIds": [98765, 98766, 98767],
+    "Goals": [
+     {
+         "GoalType": "Distance",
+         "Value": 140.1,
+         "Unit": "Miles
+     },
+     {
+         "GoalType": "Time",
+         "Value": 7.85361111111,
+         "Unit": "Hours"
+     },
+     {
+         "GoalType": "Place",
+         "Value": 1,
+         "Unit": null
+     },
+     {
+         "GoalType": "Pr",
+         "Value": true,
+         "Unit": null
+     }
+  ]
 }
 ```

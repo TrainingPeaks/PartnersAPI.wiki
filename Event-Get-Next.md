@@ -24,6 +24,7 @@ Example:
     "EventDate": "2017-08-14T00:00:00",
     "EventType": "Triathalon",
     "Name": "Ironman Kona",
-    "Description": "Details about the event"
+    "Description": "Details about the event",
+    "WorkoutIds": [98765, 98766, 98767]
 }
 ```

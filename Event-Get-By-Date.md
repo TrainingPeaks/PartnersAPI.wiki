@@ -33,7 +33,7 @@ Example:
         {
             "GoalType": "Distance",
             "Value": 140.1,
-            "Unit": "Miles
+            "Unit": "Miles"
         },
         {
             "GoalType": "Time",

@@ -37,7 +37,7 @@
 | ElevationMinimum | float | meters | |
 | Energy | float | kilojoules | |
 | EnergyPlanned | float | kilojoules | |
-| Feeling | int | scale of 0 to 10 (1: strong - 3 - 5: normal - 7 - 9:weak) |
+| Feeling | int | scale of 0 to 10 | 1:strong - 3 - 5:normal - 7 - 9:weak |
 | HeartRateAverage | int | bpm | |
 | HeartRateMaximum | int | bpm | |
 | HeartRateMinimum | int | bpm | |

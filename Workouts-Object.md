@@ -37,7 +37,7 @@
 | ElevationMinimum | float | meters | |
 | Energy | float | kilojoules | |
 | EnergyPlanned | float | kilojoules | |
-| Feeling | int | scale of 0 to 10 |
+| Feeling | int | scale of 0 to 10 (1: strong - 3 - 5: normal - 7 - 9:weak) |
 | HeartRateAverage | int | bpm | |
 | HeartRateMaximum | int | bpm | |
 | HeartRateMinimum | int | bpm | |
@@ -47,7 +47,7 @@
 | NormalizedSpeed | float | m/s | |
 | PowerAverage | int | watts | |
 | PowerMaximum | int | watts | |
-| Rpe | int | Rated perceived exertion scale scale of 0 to 10| |
+| Rpe | int | Rated perceived exertion scale scale of 1 to 10| |
 | Tags | string array | an array of tags for this workout | |
 | TempAvg | float | celsius | |
 | TempMax | float | celsius | |

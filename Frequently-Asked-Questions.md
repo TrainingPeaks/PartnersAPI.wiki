@@ -6,7 +6,7 @@
 
 ### How do I get my API credentials to production?
 > Once you have completed development using our UAT environment, please contact us in [this form](https://api.trainingpeaks.com/support/request).  We will promote your credentials after validating the data.  Please see [this page](https://github.com/TrainingPeaks/PartnersAPI/wiki/Pre-Production-Validation) to see what we validate.  
-> In order to point to production system, please refer to our [oauth page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems) and [endpoint page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems).
+> In order to point to production system, please refer to our [oauth page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems) and [endpoint page](https://github.com/TrainingPeaks/PartnersAPI/wiki/API-Endpoints).
 
 ### Why is the data in sandbox different from production?
 > We refresh sandbox environment weekly over the weekend from production.  All modifications made during the week will only be in the environment you are modifying in.  

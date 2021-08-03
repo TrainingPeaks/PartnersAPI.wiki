@@ -14,6 +14,10 @@
 ### How can I create test account in Sandbox? 
 > Please refer to [this wiki section](https://github.com/TrainingPeaks/PartnersAPI/wiki/OAuth#creating-test-users-in-sandbox)
 
+### How can I login to TrainingPeaks in Sandbox? 
+> If you created an account in the sandbox, or if you already have account in production, you can use below link to login to TrainingPeaks in Sandbox environment.
+> [TrainingPeaks Login Page](https://home.sandbox.trainingpeaks.com/login)
+
 ### How can I associate my coach account to athletes? 
 > Please refer to [this Help page](https://help.trainingpeaks.com/hc/en-us/articles/204072554-How-do-I-add-an-Athlete-to-my-Coach-Account-)
 

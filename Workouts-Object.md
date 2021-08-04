@@ -9,15 +9,15 @@
 | Distance | float | meters | |
 | DistancePlanned | float | meters | | 
 | Id | int | | Unique workout identifier
-| LastModifiedDate | datetime | | |
+| LastModifiedDate | datetime | | Date/Time, Timestamp based on Mountain time |
 | PreActivityComment | string | |
-| StartTime | datetime | local timezone | |
-| StartTimePlanned | datetime | local timezone | |
+| StartTime | datetime | Date/Time, local time | |
+| StartTimePlanned | datetime | Date/Time, local time | |
 | Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
 | Title | string | | Max of 500 characters |
 | TotalTime | float | decimal hours | |
 | TotalTimePlanned | float | decimal hours | |
-| WorkoutDay | datetime | local timezone | |
+| WorkoutDay | datetime | Date, local time | |
 | WorkoutFileFormats | string array | | an array of supported export formats for this workout |
 | WorkoutType | string | | swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other | 
 | Url | string | | (read-only) Direct URL to the workout. If opened in mobile device with TrainingPeaks app, workout should be opened in the app. | 

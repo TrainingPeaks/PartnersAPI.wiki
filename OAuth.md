@@ -69,6 +69,8 @@ The application must make an HTTPS POST request to the token URL passing the fol
         "scope": "scopes granted"
     }
     ```
+7. The access token should be used in Authorization header to access the Partners API endpoints.  
+```Authorization: bearer {access_token_here}```
 
 ## Refreshing an Access Token
 Access tokens are short lived and will expire after a brief period. When the token is granted the `expires_in` value contains the number of seconds the token is valid from issue. Using an expired access token will result in the API call returning an HTTP 401 Unauthorized response. Once expired your application will need to make a request using the access token and refresh token to get a new valid token.

@@ -1,8 +1,5 @@
 ## TrainingPeaks Public API
 
-## Sandbox Maintenance
-*On 09/23/2021, starting at 5pm (MST), the sandbox environment will be under maintenance for few hours.  If you have any questions or concerns, please submit it via [Support Request Form](http://api.trainingpeaks.com/support/request)
-
 ## Overview
 
 The TrainingPeaks public API was designed to allow authenticated external third parties access to data in TrainingPeaks. To use the API you will need the application credentials given to you by TrainingPeaks. All requests to the API require a valid OAuth token, which identifies the application and the user account that the application is accessing data on behalf of.

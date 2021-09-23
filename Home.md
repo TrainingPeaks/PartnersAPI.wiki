@@ -1,7 +1,7 @@
 ## TrainingPeaks Public API
 
 ## Sandbox Maintenance
-**On 09/23/2021, starting at 5pm (MST), the sandbox environment will be under maintenance for few hours.  If you have any questions or concerns, please submit it via [Support Request Form](http://api.trainingpeaks.com/support/request) **
+*On 09/23/2021, starting at 5pm (MST), the sandbox environment will be under maintenance for few hours.  If you have any questions or concerns, please submit it via [Support Request Form](http://api.trainingpeaks.com/support/request)
 
 ## Overview
 

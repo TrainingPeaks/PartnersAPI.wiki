@@ -7,6 +7,7 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
     * The athlete id:  Required.
     * The workout day: Required.
       * The workout day can not be more than 7 days in the past or more than a year in the future.
+      * Format: yyyy-MM-dd or yyyy-MM-ddT00:00:00 (ISO 8601) without time zone information
     * The workout type: Required.
       * valid types: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other
 * Optional Object Properties:
@@ -15,7 +16,7 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
 |----------------------|--------|-------------------------------------------------|-------------|------------|                                                  
 | Title                | string |                                                 |             |            |
 | Description          | string |                                                 |             |            |
-| StartTimePlanned     | string | Date/Time                                       |             |            |
+| StartTimePlanned     | string | Date/Time without time zone info                |             | Format: yyyy-MM-dd HH:mm:ss or yyyy-MM-ddTHH:mm:ss |
 | TotalTimePlanned     | double | Hours in decimal form. 2 hours, 30 minute = 2.5 |Max: 99:59:59|            |
 | DistancePlanned      | double | meters                                          |Max: 99999999|            |
 | TSSPlanned           | double |                                                 |Max: 9999    |            |
@@ -45,7 +46,7 @@ Example of how to format your data.
 {
    "AthleteId": "134129",
    "Title": "Example Plan",
-   "WorkoutDay": "2017-06-26T12:40:13-06:00",
+   "WorkoutDay": "2017-06-26T12:40:13",
    "TotalTimePlanned": "1",
    "WorkoutType": "run",
    "Structure": "[ { \"IntensityClass\": \"WarmUp\", \"Name\": \"Warm up\", \"Length\": { \"Unit\": \"Second\", \"Value\": 600 }, \"Type\": \"Step\", \"IntensityTarget\": { \"Unit\": \"PercentOfThresholdHr\", \"Value\": 75, \"MinValue\": 70, \"MaxValue\": 80 } }, { \"IntensityClass\": \"Active\", \"Name\": \"Active\", \"Length\": { \"Unit\": \"Second\", \"Value\": 2095 }, \"Type\": \"Step\", \"IntensityTarget\": { \"Unit\": \"PercentOfThresholdHr\", \"Value\": 90, \"MinValue\": 80, \"MaxValue\": 100 } }, { \"Type\": \"Repetition\", \"Length\": { \"Unit\": \"Repetition\", \"Value\": 3 }, \"Steps\": [ { \"IntensityClass\": \"Active\", \"Name\": \"Hard\", \"Length\": { \"Unit\": \"Second\", \"Value\": 60 }, \"Type\": \"Step\", \"IntensityTarget\": { \"Unit\": \"PercentOfThresholdHr\", \"Value\": 115 }, \"CadenceTarget\": { \"Unit\": \"rpm\", \"MinValue\": 70,            \"MaxValue\": 80 } }, { \"IntensityClass\": \"Rest\", \"Name\": \"Easy\", \"Length\": { \"Unit\": \"Second\", \"Value\": 60 }, \"Type\": \"Step\",          \"IntensityTarget\": { \"Unit\": \"PercentOfThresholdHr\", \"Value\": 70 } } ] }, { \"IntensityClass\": \"CoolDown\", \"Name\": \"Cool Down\",      \"Length\": { \"Unit\": \"Second\", \"Value\": 600 }, \"Type\": \"Step\", \"IntensityTarget\": { \"Unit\": \"PercentOfThresholdHr\", \"Value\": 75 },      \"OpenDuration\": true }]"

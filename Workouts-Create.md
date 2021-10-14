@@ -8,6 +8,7 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
     * The workout day: Required.
       * The workout day can not be more than 7 days in the past or more than a year in the future.
       * Format: yyyy-MM-dd or yyyy-MM-ddT00:00:00 (ISO 8601) without time zone information
+      * _*any time information passed will be ignored._
     * The workout type: Required.
       * valid types: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other
 * Optional Object Properties:

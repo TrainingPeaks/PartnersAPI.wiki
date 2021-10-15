@@ -21,7 +21,7 @@ Returns: An array of the coaches athletes
     "LastName": "Doe1",
     "Email": "john.doe@gmail.com",
     "CoachedBy": 987654,
-    "IsPremium": True
+    "IsPremium": true
   },
   {
     "Id": 123457,

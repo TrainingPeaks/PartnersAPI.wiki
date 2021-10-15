@@ -20,21 +20,24 @@ Returns: An array of the coaches athletes
     "FirstName": "John1",
     "LastName": "Doe1",
     "Email": "john.doe@gmail.com",
-    "CoachedBy": 987654
+    "CoachedBy": 987654,
+    "IsPremium": True
   },
   {
     "Id": 123457,
     "FirstName": "John2",
     "LastName": "Doe2",
     "Email": "john.doe2@yahoo.com",
-    "CoachedBy": 987653
+    "CoachedBy": 987653,
+    "IsPremium": False
   },
   {
     "Id": 1234568,
     "FirstName": "John3",
     "LastName": "Doe3",
     "Email": "doe3@yahoo.com",
-    "CoachedBy": 987654
+    "CoachedBy": 987654,
+    "IsPremium": True
   }
 ]
 ```

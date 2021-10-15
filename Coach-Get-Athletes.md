@@ -41,3 +41,4 @@ Returns: An array of the coaches athletes
   }
 ]
 ```
+Note: IsPremium indicates if the athlete has access to Premium features. (Athletes with trial subscription to premium features are excluded.)

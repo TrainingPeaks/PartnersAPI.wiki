@@ -26,3 +26,5 @@ The workout file in the body of the result, with the header value:
 Content-Disposition: attachment; filename="filename.ext"
 ```
 OR when the format is json see [Workout Structure Object](Workout-Structure-Object)
+
+_*when the json format is selected, please make sure that athlete has threshold/zone settings for the given workout type._

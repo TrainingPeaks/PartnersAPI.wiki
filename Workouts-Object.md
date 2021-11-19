@@ -13,7 +13,7 @@
 | PreActivityComment | string | |
 | StartTime | datetime | Date/Time, local time | |
 | StartTimePlanned | datetime | Date/Time, local time | |
-| Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
+| Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    | Used only for POST/PUT method. This will be empty for GET methods.   |
 | Title | string | | Max of 500 characters |
 | TotalTime | float | decimal hours | |
 | TotalTimePlanned | float | decimal hours | |

@@ -9,7 +9,7 @@ Returns a list workouts for the current day from an athlete’s calendar.
 * Optional Query String Parameters:
   - numberOfDays={int} 
     - Number of consecutive days to return
-    - *The number of days requested must be > 1 and <= 7*
+    - *The number of days requested must be >= 1 and <= 7*
   - includeDescription={bool}
     - Include the workout Description
   - workoutTypeFilter={string}

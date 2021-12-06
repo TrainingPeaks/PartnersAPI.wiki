@@ -5,7 +5,7 @@
 |----------|------|-------|--------------------|
 | AthleteId | int | | Unique athlete identifier |
 | Completed | bool | | |
-| Description | string | | |
+| Description | string | | Returned only when includeDescription is set to true |
 | Distance | float | meters | |
 | DistancePlanned | float | meters | | 
 | Id | int | | Unique workout identifier

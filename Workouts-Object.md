@@ -53,7 +53,7 @@
 | TempMax | float | celsius | |
 | TempMin | float | celsius | |
 | TorqueAverage | float | Nm | |
-| TorqueMaixumum | float | Nm | |
+| TorqueMaximum | float | Nm | |
 | TssActual | float | | |
 | TssCalculationMethod | String | | Undefined(or manual entry), Power, Running, Swimming, HeartRate, Trimps | 
 | TssPlanned | float | | |

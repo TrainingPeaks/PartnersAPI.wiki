@@ -15,7 +15,7 @@ https://api.trainingpeaks.com/v1/coach/profile
 Returns: A coach's profile
 ```json
 {
-    "Id": 123456,
+    "CoachId": 123456,
     "FirstName": "John",
     "LastName": "Doe"
 }

@@ -6,7 +6,7 @@ Returns a list of workouts that have been updated since the date provided. This 
 * HTTP Method: GET
 * OAuth Scope Required: workouts:read
 * Query String parameters:
-  - date: in local time. Required.
+  - date: date only in UTC. Required.
     - *Note: The minimum date is 2000-01-01, any date before this will return an error*
   - pageSize: (int) number of results to return per request. Max 100.
   - page: (int) zero based index for paging. 
@@ -18,10 +18,10 @@ Returns a list of workouts that have been updated since the date provided. This 
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/changed?date=2017-10-01T00:00:00.00000Z&pageSize=50&page0
+https://api.sandbox.trainingpeaks.com/v1/workouts/changed?date=2017-10-01&pageSize=50&page0
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/changed?date=2017-10-01T00:00:00.00000Z&pageSize=50&page0
+https://api.trainingpeaks.com/v1/workouts/changed?date=2017-10-01&pageSize=50&page0
 ```
 
 Returns:

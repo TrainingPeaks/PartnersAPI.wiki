@@ -28,4 +28,4 @@ Content-Disposition: attachment; filename="filename.ext"
 OR when the format is json see [Workout Structure Object](Workout-Structure-Object)
 
 _*When the json format is selected, please make sure that athlete has threshold/zone settings for the given workout type._  
-_*If your application need the notes for each workout step, choose json, mrc, erg, or zwo file format._
+_*If your application need the notes for each workout step, choose **json**, **mrc**, **erg**, or **zwo** file format._

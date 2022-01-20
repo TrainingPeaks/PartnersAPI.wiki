@@ -11,7 +11,8 @@ Data structure with the following fields:
   - Original name of the file with file extension that identifies the type of file, such as "2014-05-19-15-07-22.fit"
   - The filename must not contain any of the following reserved characters: / \ ? % * : | " < > . or [space]
 * Data: string, required.
-  - **Base64** encoded file contents. GZipped files are supported to decrease size, especially for large XML format files.
+  - **Base64** encoded file contents. GZipped files are supported to decrease size, especially for large XML format files.  
+  - Please see list of supported file format at [this help page](https://help.trainingpeaks.com/hc/en-us/articles/204070354-Compatible-Device-Files),
 * WorkoutDay: DateTime, optional. 
   - Optional day of workout which overrides the date contained in the file.
   - Format: yyyy-MM-dd or yyyy-MM-ddT00:00:00 (ISO 8601) 

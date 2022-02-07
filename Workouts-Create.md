@@ -2,7 +2,8 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
 
 * Resource endpoint: **/v1/workouts/plan**
 * HTTP Method: **POST**
-* OAuth Scope Required: **workouts:plan** (if the athlete is the user, athlete:profile is also required to get the athlete ID)
+* OAuth Scope Required: **workouts:plan** (if the athlete is the user, athlete:profile is also required to get the athlete ID)  
+* _Trying to create planned workout for basic athletes will result in 403 status code_
 * Input:
     * The athlete id:  Required.
     * The workout day: Required.

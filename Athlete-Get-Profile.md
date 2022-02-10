@@ -20,9 +20,12 @@ Returns: An athlete’s profile
     "LastName": "Doe",
     "Email": "jdoe@gmail.com",
     "TimeZone": "America/Denver",
+    "BirthMonth": "1980-10",
+    "Sex": "m",
     "CoachedBy": 987654,
     "Weight": 87.5223617553711,
-    "IsPremium": true
+    "IsPremium": true,
+    "PreferredUnits": "English"
 }
 ```
 _Note: Weight is in kilograms_  

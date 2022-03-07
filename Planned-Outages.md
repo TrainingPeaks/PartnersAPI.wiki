@@ -4,5 +4,8 @@
 ### Recurring Planned Outages
 * **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh sandbox database with production database. This process takes few hours.   
 
+### Unplanned Outages
+* **Sandbox** : March-05-2022 6:10 PM (MST) - March-07-2022 8:30 AM (MST) : Failed sandbox database refresh.
+
 ### Completed Planned Outages
 * **Sandbox** : March-02-2022 1:00 PM (MST) - less than 2 hour 

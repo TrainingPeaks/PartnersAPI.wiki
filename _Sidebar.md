@@ -12,6 +12,6 @@
   * [WorkoutStructure](Workout-Structure-Object)
 
 * [FAQ](Frequently-Asked-Questions)
-* [Planned Outages](Planned-Outages)
+* [Maintenance/Outages](Maintenance-and-Outages)
 * [Pre Production Validation](Pre-Production-Validation)
 * [Contact us](Contact-API-Partnerships-Team)

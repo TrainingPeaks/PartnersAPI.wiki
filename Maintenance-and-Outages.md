@@ -1,5 +1,5 @@
 ### Upcoming Planned Outages
-* **Sandbox** : March-23-2022 5:00 PM (MST) - Failover testing, expecting slight performance degradation.    
+* **Sandbox** : March-28-2022 11:30 AM (MST) - Failover testing, expecting slight performance degradation.    
 
 ### Recurring Planned Outages
 * **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh sandbox database with production database. This process takes few hours.   

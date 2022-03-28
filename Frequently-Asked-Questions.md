@@ -32,13 +32,13 @@
 ### Why is GET call for workouts not returning descriptions field?
 > For some of the GET calls that return [workout object](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Object), please add `includeDescription=true` to the query string of the GET request.
 > Following endpoints have option to include description field
-> * [/v1/workouts/{start date}/{end date}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get)
-> * [/v1/workouts/{athleteId}/{start date}/{end date}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Athlete-Workouts)
-> * [/v1/workouts/{athlete_id}/changed](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Changed-For-Athlete)
-> * [/v1/workouts/changes](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Changed)
-> * [/v1/workouts/id/{id}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-By-Id)
-> * [/v1/workouts/{athleteId}/id/{id}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Athlete-Workouts-By-Id)
-> * [/v1/workouts/wod/](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-Get)
+> * [/v2/workouts/{start date}/{end date}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get)
+> * [/v2/workouts/{athleteId}/{start date}/{end date}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Athlete-Workouts)
+> * [/v2/workouts/{athlete_id}/changed](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Changed-For-Athlete)
+> * [/v2/workouts/changes](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Changed)
+> * [/v2/workouts/id/{id}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-By-Id)
+> * [/v2/workouts/{athleteId}/id/{id}](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Get-Athlete-Workouts-By-Id)
+> * [/v2/workouts/wod/](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-Get)
 
 ### Why is /workouts/details not returning anything?
 > In order for getting /workouts/details to return, it needs to satisfy following condition.

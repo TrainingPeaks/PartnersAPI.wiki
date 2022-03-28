@@ -1,6 +1,18 @@
 ## TrainingPeaks Public API
 
-## Overview
+## Upcoming API Changes
+
+>## Workout ID changes from Int32 to Int64
+>### Old endpoints to be deprecated 2022-11-15
+>
+>View the [Workout ID Changes](Workout-ID-Changes) page for more details.
+
+>## File upload changes from synchronous to asynchronous
+>### Synchronous endpoints to be deprecated 2023-04-01
+>
+>View the [File Upload](File-Upload) page for more details
+
+## API Overview
 
 The TrainingPeaks public API was designed to allow authenticated external third parties access to data in TrainingPeaks. To use the API you will need the application credentials given to you by TrainingPeaks. All requests to the API require a valid OAuth token, which identifies the application and the user account that the application is accessing data on behalf of.
 
@@ -12,7 +24,7 @@ The TrainingPeaks public API was designed to allow authenticated external third 
 A [valid access token](OAuth) is requires for every API request. Requests must be made over an HTTPS connection and include an `Authorization` header of type `Bearer` with your access token value.
 
 ```
-POST /v1/file HTTP/1.1
+POST /v3/file HTTP/1.1
 Host: api.sandbox.trainingpeaks.com
 Content-Type: application/json
 Authorization: Bearer gAAAAMYien...

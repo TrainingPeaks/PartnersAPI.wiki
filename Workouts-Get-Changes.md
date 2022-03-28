@@ -5,7 +5,7 @@ Workouts
 
 Returns a list of workouts that have been updated since the date provided. This will return two lists, one of deleted workout ids and another of workouts that have been modified. 
 
-* Resource endpoint: /v1/workouts/changes/{since_date}?pageSize=50&page=0
+* Resource endpoint: /v2/workouts/changes/{since_date}?pageSize=50&page=0
 * HTTP Method: GET
 * OAuth Scope Required: workouts:read
 * Input:
@@ -20,10 +20,10 @@ Returns a list of workouts that have been updated since the date provided. This 
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/changes/2017-10-01?pageSize=50&page0
+https://api.sandbox.trainingpeaks.com/v2/workouts/changes/2017-10-01?pageSize=50&page0
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/changes/2017-10-01?pageSize=50&page0
+https://api.trainingpeaks.com/v2/workouts/changes/2017-10-01?pageSize=50&page0
 ```
 
 Returns:

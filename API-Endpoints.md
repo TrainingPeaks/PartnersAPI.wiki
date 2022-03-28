@@ -16,7 +16,7 @@
 * [**GET** v1/coach/profile](Coach-Get-Profile)
 
 ## File
-* [**POST** v1/file](File-Upload)
+* [**POST** v3/file](File-Upload)
 
 ## Metrics
 * [**GET** v1/metrics/{metric id}](Metrics-Get)
@@ -25,29 +25,29 @@
 * [**POST** v1/metrics](Metrics-Create)
 
 ## Workouts
-* [**GET** v1/workouts/{start date}/{end date}](Workouts-Get)
-* [**GET** v1/workouts/{athlete id}/{start date}/{end date}](Workouts-Get-Athlete-Workouts)
-* [**GET** v1/workouts/changed?date={date}](Workouts-Get-Changed)
-* [**GET** v1/workouts/{athlete id}/changed?date={date}](Workouts-Get-Changed-For-Athlete)
-* [**GET** v1/workouts/wod/{date}](Workout-Of-The-Day-Get)
-* [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
-* [**POST** v1/workouts/plan](Workouts-Create)
-* [**PUT** v1/workouts/plan/{id}](Workouts-Update)
-* [**GET** v1/workouts/id/{id}](Workouts-Get-By-Id)
-* [**DELETE** v1/workouts/id/{id}](Workouts-Delete)
-* [**GET** v1/workouts/{athlete id}/id/{id}](Workouts-Get-Athlete-Workouts-By-Id)
-* [**DELETE** v1/workouts/{athlete id}/id/{id}](Workouts-Delete-Athlete-Workouts-By-Id)
-* [**GET** v1/workouts/id/{id}/meanmaxes](Workouts-Get-Mean-Max-Data)
-* [**GET** v1/workouts/{athlete id}/id/{id}/meanmaxes](Workouts-Get-Athlete-Mean-Max-Data)
-* [**GET** v1/workouts/id/{id}/timeinzones](Workouts-Get-Time-in-Zones)
-* [**GET** v1/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
-* [**GET** v1/workouts/id/{id}/details](Workouts-Get-Details)
-* [**GET** v1/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
+* [**GET** v2/workouts/{start date}/{end date}](Workouts-Get)
+* [**GET** v2/workouts/{athlete id}/{start date}/{end date}](Workouts-Get-Athlete-Workouts)
+* [**GET** v2/workouts/changed?date={date}](Workouts-Get-Changed)
+* [**GET** v2/workouts/{athlete id}/changed?date={date}](Workouts-Get-Changed-For-Athlete)
+* [**GET** v2/workouts/wod/{date}](Workout-Of-The-Day-Get)
+* [**GET** v2/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
+* [**POST** v2/workouts/plan](Workouts-Create)
+* [**PUT** v2/workouts/plan/{id}](Workouts-Update)
+* [**GET** v2/workouts/id/{id}](Workouts-Get-By-Id)
+* [**DELETE** v2/workouts/id/{id}](Workouts-Delete)
+* [**GET** v2/workouts/{athlete id}/id/{id}](Workouts-Get-Athlete-Workouts-By-Id)
+* [**DELETE** v2/workouts/{athlete id}/id/{id}](Workouts-Delete-Athlete-Workouts-By-Id)
+* [**GET** v2/workouts/id/{id}/meanmaxes](Workouts-Get-Mean-Max-Data)
+* [**GET** v2/workouts/{athlete id}/id/{id}/meanmaxes](Workouts-Get-Athlete-Mean-Max-Data)
+* [**GET** v2/workouts/id/{id}/timeinzones](Workouts-Get-Time-in-Zones)
+* [**GET** v2/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
+* [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
+* [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
 
 ## Events
-* [**GET** v1/events/next](Event-Get-Next)
-* [**GET** v1/events/{date}](Event-Get-By-Date)
-* [**POST** v1/events](Event-Create)
+* [**GET** v2/events/next](Event-Get-Next)
+* [**GET** v2/events/{date}](Event-Get-By-Date)
+* [**POST** v2/events](Event-Create)
 
 ## SCOPES
 Note: Scopes are not inclusive. For example `workouts:details` does not imply or include `workouts:read`
@@ -65,12 +65,12 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v1/coach/assistants/{assistant id}/athletes](Coach-Get-Assistant-Athletes)
   * [**GET** v1/coach/profile](Coach-Get-Profile)
 * events:write
-  * [**POST** v1/events](Event-Create)
+  * [**POST** v2/events](Event-Create)
 * events:read
-  * [**GET** v1/events/next](Event-Get-Next)
-  * [**GET** v1/events/{date}](Event-Get-By-Date)
+  * [**GET** v2/events/next](Event-Get-Next)
+  * [**GET** v2/events/{date}](Event-Get-By-Date)
 * file:write
-  * [**POST** v1/file](File-Upload)
+  * [**POST** v3/file](File-Upload)
 * metrics:read
   * [**GET** v1/metrics/{metric id}](Metrics-Get)
   * [**GET** v1/metrics/{start date}/{end date}](Metrics-Get-By-Date-Range)
@@ -78,27 +78,27 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * metrics:write
   * [**POST** v1/metrics](Metrics-Create)
 * workouts:plan
-  * [**POST** v1/workouts/plan](Workouts-Create)
-  * [**PUT** v1/workouts/plan/{id}](Workouts-Update)
-  * [**DELETE** v1/workouts/id/{id}](Workouts-Delete)
-  * [**DELETE** v1/workouts/{athlete id}/id/{id}](Workouts-Delete-Athlete-Workouts-By-Id)
+  * [**POST** v2/workouts/plan](Workouts-Create)
+  * [**PUT** v2/workouts/plan/{id}](Workouts-Update)
+  * [**DELETE** v2/workouts/id/{id}](Workouts-Delete)
+  * [**DELETE** v2/workouts/{athlete id}/id/{id}](Workouts-Delete-Athlete-Workouts-By-Id)
 * workouts:read
-  * [**GET** v1/workouts/{athlete id}/{start date}/{end date}](Workouts-Get-Athlete-Workouts)
-  * [**GET** v1/workouts/{start date}/{end date}](Workouts-Get)
-  * [**GET** v1/workouts/changed?date={date}](Workouts-Get-Changed)
-  * [**GET** v1/workouts/{athlete id}/changed?date={date}](Workouts-Get-Changed-For-Athlete)
-  * [**GET** v1/workouts/id/{id}](Workouts-Get-By-Id)
-  * [**GET** v1/workouts/{athlete id}/id/{id}](Workouts-Get-Athlete-Workouts-By-Id)
-  * [**GET** v1/workouts/id/{id}/meanmaxes](Workouts-Get-Mean-Max-Data)
-  * [**GET** v1/workouts/{athlete id}/id/{id}/meanmaxes](Workouts-Get-Athlete-Mean-Max-Data)
-  * [**GET** v1/workouts/id/{id}/timeinzones](Workouts-Get-Time-in-Zones)
-  * [**GET** v1/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
+  * [**GET** v2/workouts/{athlete id}/{start date}/{end date}](Workouts-Get-Athlete-Workouts)
+  * [**GET** v2/workouts/{start date}/{end date}](Workouts-Get)
+  * [**GET** v2/workouts/changed?date={date}](Workouts-Get-Changed)
+  * [**GET** v2/workouts/{athlete id}/changed?date={date}](Workouts-Get-Changed-For-Athlete)
+  * [**GET** v2/workouts/id/{id}](Workouts-Get-By-Id)
+  * [**GET** v2/workouts/{athlete id}/id/{id}](Workouts-Get-Athlete-Workouts-By-Id)
+  * [**GET** v2/workouts/id/{id}/meanmaxes](Workouts-Get-Mean-Max-Data)
+  * [**GET** v2/workouts/{athlete id}/id/{id}/meanmaxes](Workouts-Get-Athlete-Mean-Max-Data)
+  * [**GET** v2/workouts/id/{id}/timeinzones](Workouts-Get-Time-in-Zones)
+  * [**GET** v2/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
 * workouts:wod
-  * [**GET** v1/workouts/wod/{date}](Workout-Of-The-Day-Get)
-  * [**GET** v1/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
+  * [**GET** v2/workouts/wod/{date}](Workout-Of-The-Day-Get)
+  * [**GET** v2/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
 * workouts:details
-  * [**GET** v1/workouts/id/{id}/details](Workouts-Get-Details)
-  * [**GET** v1/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
+  * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
+  * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
 
 ## Objects
 * [**Events**](Event-Object)

@@ -1,7 +1,7 @@
 Workout(s) of the Day
 Returns a list workouts for the current day from an athlete’s calendar.
 
-* Resource endpoint: **/v1/workouts/wod/{date}**
+* Resource endpoint: **/v2/workouts/wod/{date}**
 * HTTP Method: **GET**
 * OAuth Scope Required: **workouts:wod**
 * Input:
@@ -20,12 +20,12 @@ Returns a list workouts for the current day from an athlete’s calendar.
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/wod/2017-01-04
-https://api.sandbox.trainingpeaks.com/v1/workouts/wod/2017-01-04?numberOfDays=3
+https://api.sandbox.trainingpeaks.com/v2/workouts/wod/2017-01-04
+https://api.sandbox.trainingpeaks.com/v2/workouts/wod/2017-01-04?numberOfDays=3
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/wod/2017-01-04
-https://api.trainingpeaks.com/v1/workouts/wod/2017-01-04?numberOfDays=3
+https://api.trainingpeaks.com/v2/workouts/wod/2017-01-04
+https://api.trainingpeaks.com/v2/workouts/wod/2017-01-04?numberOfDays=3
 ```
 
 Returns:

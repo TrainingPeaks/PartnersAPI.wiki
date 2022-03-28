@@ -1,5 +1,5 @@
 #### Endpoint:
-* Resource endpoint: **/v1/events/{date}**
+* Resource endpoint: **/v2/events/{date}**
 * HTTP Method: **GET**
 * OAuth Scope Required: **events:read**
 * Input:
@@ -8,15 +8,15 @@
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/events/{date}
+https://api.sandbox.trainingpeaks.com/v2/events/{date}
 
 Production:
-https://api.trainingpeaks.com/v1/events/{date}
+https://api.trainingpeaks.com/v2/events/{date}
 ```
 
 Returns:
 
-A list of event objects
+A list of [event objects](Event-Object)
 
 Example:
 ```json

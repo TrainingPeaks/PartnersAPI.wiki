@@ -1,20 +1,20 @@
 #### Endpoint:
-* Resource endpoint: **/v1/events/next**
+* Resource endpoint: **/v2/events/next**
 * HTTP Method: **GET**
 * OAuth Scope Required: **events:read**
 
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/events/next
+https://api.sandbox.trainingpeaks.com/v2/events/next
 
 Production:
-https://api.trainingpeaks.com/v1/events/next
+https://api.trainingpeaks.com/v2/events/next
 ```
 
 Returns:
 
-An event object
+An [event object](Event-Object)
 
 Example:
 ```json

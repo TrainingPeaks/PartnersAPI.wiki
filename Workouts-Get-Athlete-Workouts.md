@@ -1,5 +1,5 @@
 #### Endpoint:
-* Resource endpoint: **/v1/workouts/{athleteId}/{start date}/{end date}**
+* Resource endpoint: **/v2/workouts/{athleteId}/{start date}/{end date}**
 * HTTP Method: **GET**
 * OAuth Scope Required: **workouts:read**
 * Input:
@@ -15,10 +15,10 @@
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/123456/2017-01-01/2017-01-04
+https://api.sandbox.trainingpeaks.com/v2/workouts/123456/2017-01-01/2017-01-04
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/123456/2017-01-01/2017-01-04
+https://api.trainingpeaks.com/v2/workouts/123456/2017-01-01/2017-01-04
 ```
 
 Returns:

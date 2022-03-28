@@ -1,6 +1,6 @@
 Allows a coach or athlete to alter any future workouts that are not completed on an athlete’s calendar.
 
-* Resource endpoint: **/v1/workouts/plan/{id}**
+* Resource endpoint: **/v2/workouts/plan/{id}**
 * HTTP Method: **PUT**
 * OAuth Scope Required: **workouts:plan**
 * Input:
@@ -15,10 +15,10 @@ Allows a coach or athlete to alter any future workouts that are not completed on
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/plan/{id}
+https://api.sandbox.trainingpeaks.com/v2/workouts/plan/{id}
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/plan/{id}
+https://api.trainingpeaks.com/v2/workouts/plan/{id}
 ```
 
 Example of how to format your data.

@@ -2,7 +2,7 @@ Workout's mean max data for coaches
 
 Returns a workout's mean max data a specific athlete’s workout.
 
-* Resource endpoint: /v1/workouts/{athleteid}/id/{id}/meanmaxes
+* Resource endpoint: /v2/workouts/{athleteid}/id/{id}/meanmaxes
 * HTTP Method: GET
 * OAuth Scope Required: workouts:read
 * Input:
@@ -12,10 +12,10 @@ Returns a workout's mean max data a specific athlete’s workout.
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/54321/id/123456789/meanmaxes
+https://api.sandbox.trainingpeaks.com/v2/workouts/54321/id/123456789/meanmaxes
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/54321/id/123456789/meanmaxes
+https://api.trainingpeaks.com/v2/workouts/54321/id/123456789/meanmaxes
 ```
 
 Returns:

@@ -4,7 +4,7 @@ Upload a new device file to a user account.
 * Resource endpoints:**/v3/file**
 * HTTP Method: **POST**
 * OAuth Scope Required: **file:write**
-* Body: [Uploaded Workout File Data](Uploaded-Workout-FileData)
+* Body: [Uploaded Workout File Data](Uploaded-Workout-File-Data)
 * Returns: HTTP Accepted (202), with file status URL
 
 ## Check Upload Status

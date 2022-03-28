@@ -1,5 +1,43 @@
 ## Workout Object Properties
 
+Example:
+
+```json
+{
+	"AthleteId": 1234567,
+	"CadenceAverage": 81,
+	"CadenceMaximum": 122,
+	"Calories": 742,
+	"Completed": false,
+	"Distance": 39647.4609375,
+	"ElevationAverage": 1603.8306884765625,
+	"ElevationGain": 313.0,
+	"ElevationLoss": 306.0,
+	"ElevationMaximum": 1735.0,
+	"ElevationMinimum": 1548.60009765625,
+	"Energy": 742.105,
+	"HeartRateAverage": 153,
+	"HeartRateMaximum": 178,
+	"HeartRateMinimum": 90,
+	"IF": 0.9356240333684082,
+	"Id": 1234567890,
+	"NormalizedPower": 187.0,
+	"PowerAverage": 167,
+	"PowerMaximum": 524,
+	"StartTime": "2014-04-15T12:57:59",
+	"TempAvg": 15.8412943,
+	"TempMax": 20.0,
+	"TempMin": 14.0,
+	"TotalTime": 1.2443747520446777,
+	"TssActual": 108.16,
+	"TssCalculationMethod": "Power",
+	"VelocityAverage": 8.850000381469727,
+	"VelocityMaximum": 19.80699920654297,
+	"WorkoutDay": "2014-04-15T00:00:00",
+	"WorkoutType": "Bike"
+}
+```
+
 ### For Basic and Premium Athletes
 | Property | Type | Units | Notes |
 |----------|------|-------|--------------------|
@@ -8,7 +46,7 @@
 | Description | string | | Returned only when includeDescription is set to `true` |
 | Distance | float | meters | |
 | DistancePlanned | float | meters | | 
-| Id | int | | Unique workout identifier
+| Id | long | | Unique workout identifier
 | LastModifiedDate | datetime | | Date/Time, Timestamp based on Mountain time |
 | PreActivityComment | string | |
 | StartTime | datetime | Date/Time, local time | |

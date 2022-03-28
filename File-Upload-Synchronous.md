@@ -8,6 +8,6 @@ Upload a new device file to a user account.
 * Resource endpoint: **/v2/file/synchronous**
 * HTTP Method: **POST**
 * OAuth Scope Required: **file:write**
-* Body: [Uploaded Workout File Data](Uploaded-Workout-FileData)
+* Body: [Uploaded Workout File Data](Uploaded-Workout-File-Data)
 * Returns: [Workouts Object](Workouts-Object) Array
 

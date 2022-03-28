@@ -5,10 +5,10 @@ The Partner API works for both Premium and Basic athlete data, however there are
 The following endpoints require the athlete to be premium. If not they will return an HTTP 403 (Forbidden)
 
 * `v1/metrics/{athleteId}/{startDate}/{endDate}`
-* `v1/workouts/{athleteId}/id/{workoutId}/meanmaxes`
-* `v1/workouts/{athleteId}/id/{workoutId}/timeinzones`
-* `vi/workouts/{athleteId}/id/{workoutId}/details`
-* `v1/workouts/plan` - must be a coach allowed to plan for the athlete or a premium athletes
+* `v2/workouts/{athleteId}/id/{workoutId}/meanmaxes`
+* `v2/workouts/{athleteId}/id/{workoutId}/timeinzones`
+* `v2/workouts/{athleteId}/id/{workoutId}/details`
+* `v2/workouts/plan` - must be a coach allowed to plan for the athlete or a premium athletes
 
 ### Restricted Data
 The following field values are not returned (will be null) for basic athletes for _any_ endpoint that returns workout data:

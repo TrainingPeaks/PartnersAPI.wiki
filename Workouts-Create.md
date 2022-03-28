@@ -1,6 +1,6 @@
 Allows a coach or athlete to plan workouts on an athlete’s calendar.
 
-* Resource endpoint: **/v1/workouts/plan**
+* Resource endpoint: **/v2/workouts/plan**
 * HTTP Method: **POST**
 * OAuth Scope Required: **workouts:plan** (if the athlete is the user, athlete:profile is also required to get the athlete ID)  
 * _Trying to create planned workout for basic athletes will result in 403 status code_
@@ -36,10 +36,10 @@ See the [Workout](Workouts-Object) Object for more detail
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/plan
+https://api.sandbox.trainingpeaks.com/v2/workouts/plan
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/plan
+https://api.trainingpeaks.com/v2/workouts/plan
 ```
 
 Example of how to format your data.

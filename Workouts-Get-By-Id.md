@@ -2,7 +2,7 @@ Workouts
 
 Returns a workout object from an athlete’s calendar. 
 
-* Resource endpoint: /v1/workouts/id/{id}
+* Resource endpoint: /v2/workouts/id/{id}
 * HTTP Method: GET
 * OAuth Scope Required: workouts:read
 * Input:
@@ -14,10 +14,10 @@ Returns a workout object from an athlete’s calendar.
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/id/123456789
+https://api.sandbox.trainingpeaks.com/v2/workouts/id/123456789
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/id/123456789
+https://api.trainingpeaks.com/v2/workouts/id/123456789
 ```
 
 Returns:

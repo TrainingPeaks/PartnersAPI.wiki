@@ -2,7 +2,7 @@ Workout's detailed data
 
 Returns detailed data for a specific athlete's workout. This includes the time series data as well as a break down of statistics for the workout and laps. 
 
-* Resource endpoint: /v1/workouts/id/{id}/details
+* Resource endpoint: /v2/workouts/id/{id}/details
 * HTTP Method: GET
 * OAuth Scope Required: workouts:details
 * Input:
@@ -11,10 +11,10 @@ Returns detailed data for a specific athlete's workout. This includes the time s
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/id/123456789/details
+https://api.sandbox.trainingpeaks.com/v2/workouts/id/123456789/details
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/id/123456789/details
+https://api.trainingpeaks.com/v2/workouts/id/123456789/details
 ```
 
 Returns: A workout detail object containing:

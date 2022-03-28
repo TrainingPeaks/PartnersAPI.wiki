@@ -2,7 +2,7 @@ Workouts
 
 Returns a list of workouts for the date range from an athlete’s calendar. This method will be made available to services and apps that upload workout files and are required to verify that a duplicate workout does not already exist in the athlete’s account.
 
-* Resource endpoint: /v1/workouts/{start date}/{end date}
+* Resource endpoint: /v2/workouts/{start date}/{end date}
 * HTTP Method: GET
 * OAuth Scope Required: workouts:read
 * Input:
@@ -17,10 +17,10 @@ Returns a list of workouts for the date range from an athlete’s calendar. This
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/2017-01-01/2017-01-04
+https://api.sandbox.trainingpeaks.com/v2/workouts/2017-01-01/2017-01-04
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/2017-01-01/2017-01-04
+https://api.trainingpeaks.com/v2/workouts/2017-01-01/2017-01-04
 ```
 
 Returns:

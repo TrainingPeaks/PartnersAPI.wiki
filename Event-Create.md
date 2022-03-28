@@ -1,6 +1,6 @@
 Allows a coach or athlete to plan events on an athlete’s calendar.
 
-* Resource endpoint: **/v1/events**
+* Resource endpoint: **/v2/events**
 * HTTP Method: **POST**
 * OAuth Scope Required: **events:write**
 * Input:
@@ -12,10 +12,10 @@ Allows a coach or athlete to plan events on an athlete’s calendar.
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/events
+https://api.sandbox.trainingpeaks.com/v2/events
 
 Production:
-https://api.trainingpeaks.com/v1/events
+https://api.trainingpeaks.com/v2/events
 ```
 
 Example of how to format your data.

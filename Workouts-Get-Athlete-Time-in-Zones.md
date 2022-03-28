@@ -2,7 +2,7 @@ Workout's time in zones for coaches
 
 Returns a workout's time in zone data a specific athlete’s workout.
 
-* Resource endpoint: /v1/workouts/{athleteid}/id/{id}/timeinzones
+* Resource endpoint: /v2/workouts/{athleteid}/id/{id}/timeinzones
 * HTTP Method: GET
 * OAuth Scope Required: workouts:read
 * Input:
@@ -12,10 +12,10 @@ Returns a workout's time in zone data a specific athlete’s workout.
 Example:
 ```
 Testing:
-https://api.sandbox.trainingpeaks.com/v1/workouts/54321/id/123456789/timeinzones
+https://api.sandbox.trainingpeaks.com/v2/workouts/54321/id/123456789/timeinzones
 
 Production:
-https://api.trainingpeaks.com/v1/workouts/54321/id/123456789/timeinzones
+https://api.trainingpeaks.com/v2/workouts/54321/id/123456789/timeinzones
 ```
 
 Returns:

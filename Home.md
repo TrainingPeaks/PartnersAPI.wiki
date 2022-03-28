@@ -1,4 +1,4 @@
-# TrainingPeaks Public API
+## TrainingPeaks Public API
 
 ## Upcoming API Changes
 
@@ -33,7 +33,7 @@ The TrainingPeaks public API was designed to allow authenticated external third 
 A [valid access token](OAuth) is requires for every API request. Requests must be made over an HTTPS connection and include an `Authorization` header of type `Bearer` with your access token value.
 
 ```
-POST /v1/file HTTP/1.1
+POST /v3/file HTTP/1.1
 Host: api.sandbox.trainingpeaks.com
 Content-Type: application/json
 Authorization: Bearer gAAAAMYien...

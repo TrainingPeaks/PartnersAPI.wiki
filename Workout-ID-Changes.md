@@ -34,7 +34,7 @@
 | GET    | /v1/workouts/id/{workoutId:int}/meanmaxes                            | /v2/workouts/id/{workoutId:long}/meanmaxes                           |
 | GET    | /v1/workouts/{athleteId:int}/id/{workoutId:int}/meanmaxes            | /v2/workouts/{athleteId:int}/id/{workoutId:long}/meanmaxes           |
 | GET    | /v1/workouts/id/{workoutId:int}/timeinzones                          | /v2/workouts/id/{workoutId:long}/timeinzones                         |
-| GET    | /v1/{athleteId:int}/id/{workoutId:int}/timeinzones          | /v2/workouts/{athleteId:int}/id/{workoutId:long}/timeinzones         |
+| GET    | /v1/workouts/{athleteId:int}/id/{workoutId:int}/timeinzones          | /v2/workouts/{athleteId:int}/id/{workoutId:long}/timeinzones         |
 | GET    | /v1/workouts/id/{workoutId:int}/details                              | /v2/workouts/id/{workoutId:long}/details                             |
 | GET    | /v1/workouts/{athleteId:int}/id/{workoutId:int}/details              | /v2/workouts/{athleteId:int}/id/{workoutId:long}/details             |
 | GET    | /v1/workouts/{startDate:datetime}/{endDate:datetime}                 | /v2/workouts/{startDate:datetime}/{endDate:datetime}                 |

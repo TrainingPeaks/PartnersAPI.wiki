@@ -4,6 +4,7 @@ The Partner API works for both Premium and Basic athlete data, however there are
 ### Premium Athlete Restricted Endpoints
 The following endpoints require the athlete to be premium. If not they will return an HTTP 403 (Forbidden)
 
+* `v1/metrics/{startDate}/{endDate}`  
 * `v1/metrics/{athleteId}/{startDate}/{endDate}`
 * `v2/workouts/{athleteId}/id/{workoutId}/meanmaxes`
 * `v2/workouts/{athleteId}/id/{workoutId}/timeinzones`

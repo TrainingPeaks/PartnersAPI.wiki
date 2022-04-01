@@ -1,14 +1,12 @@
-## Upcoming API Changes
+### Upcoming API Changes
+#### Workout ID changes from Int32 to Int64
+- **Old endpoints to be deprecated 2022-11-15**  
+- View the [Workout ID Changes](Workout-ID-Changes) page for more details.
+#### File upload changes from synchronous to asynchronous
+- **Synchronous endpoints to be deprecated 2023-04-01**  
+- View the [File Upload](File-Upload) page for more details
 
->## Workout ID changes from Int32 to Int64
->### Old endpoints to be deprecated 2022-11-15
->
->View the [Workout ID Changes](Workout-ID-Changes) page for more details.
-
->## File upload changes from synchronous to asynchronous
->### Synchronous endpoints to be deprecated 2023-04-01
->
->View the [File Upload](File-Upload) page for more details
+***
 
 ### Upcoming Planned Outages
 * None planned.

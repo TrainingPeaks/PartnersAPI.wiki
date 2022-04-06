@@ -9,7 +9,7 @@
 ***
 
 ### Upcoming Planned Outages
-* None planned.
+* **Production** : April-9-2022 7:00 PM to 11:00 PM (MDT) - System maintenance    
 
 ### Recurring Planned Outages
 * **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh sandbox database with production database. This process takes few hours.   

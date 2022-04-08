@@ -15,7 +15,7 @@
 * **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh sandbox database with production database. This process takes few hours.   
 
 ### Unplanned Outages
-* **Production** : April-06-2022 12:10 PM (MST) - April-06-2022 2:10 PM (MST) : Bug introduced was removed successfully.
+* **Production** : April-06-2022 12:10 PM (MDT) - April-06-2022 2:10 PM (MDT) : Bug introduced was removed successfully.
 * **Sandbox** : March-05-2022 6:10 PM (MST) - March-07-2022 8:30 AM (MST) : Failed sandbox database refresh.
 
 ### Completed Planned Outages

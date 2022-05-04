@@ -124,11 +124,12 @@ Example JSON:
 
 3. Notes
     - Length values are integers.
+    - Length is required.
     - Percentages are decimals.
     - Steps may or may not have a name.
     - Steps may or may not have notes.
     - RPE values are integers (with no unit and no relation to any threshold).
-    - For open duration steps you can add `"OpenDuration" : true` to a step.
+    - For open duration steps you can add `"OpenDuration" : true` to a step (Length is still required, when OpenDuration is set to true).
     - Target Intensity Value will also be present.
     - The MinValue and MaxValue target intensities are optional.
     - When the MinValue and MaxValue targets intensities are provided, the Value should always be the midpoint.

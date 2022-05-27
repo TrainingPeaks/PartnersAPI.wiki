@@ -28,7 +28,7 @@ To access resources on behalf of a user, your application needs to get explicit 
     | `client_id` | Unique application identifier obtained from TrainingPeaks |
     | `scope` | _Space delimited list_ of permissions requested (see API documentation required scopes for method calls). You cannot request more scopes than your client has been allowed. If you do the `authorize` request will succeed, but the `token` request will fail with `invalid_grant`. |
     | `redirect_uri` | URI where to redirect the user after permission is granted. |  
-    ``` http
+    ``` 
     For example, if your oauth information is below:  
     client_id: my_client_identifier    
     scopes: workouts:read athlete:profile  
@@ -58,7 +58,7 @@ The application must make an HTTPS POST request to the token URL passing the fol
 
 6. The TrainingPeaks OAuth server will return a JSON object with the access token, refresh token, access token expiration in seconds, and the granted scopes. The response will looks similar to the following:
 
-    ```json
+    ```
     HTTP/1.1 200 OK
     Content-Type: application/json; charset=utf-8
     {

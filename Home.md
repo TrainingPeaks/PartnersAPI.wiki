@@ -7,7 +7,10 @@
 ### File upload changes from synchronous to asynchronous
 - **Synchronous endpoints to be deprecated 2023-04-01**
 - View the [File Upload](File-Upload) page for more details
-
+### Metrics endpoint (read / write)
+- TimeZoneId will be obsolete field.
+- DateTime information will be exactly how it was uploaded to TrainingPeaks
+- We discontinue copying Metrics data from production to sandbox environment
 ***
 
 ## API Overview

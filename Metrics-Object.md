@@ -6,7 +6,7 @@
 | MetricId               | int    | | |
 | AthleteId              | int    | | |
 | DateTime               | datetime | | Will be truncated to the minute |
-| TimeZoneId             | string | | If TimeZoneId is supplied, metrics will be displayed as local time in this time zone. Otherwise, metrics will be displayed as local time in user’s default time zone. [IANA time zone id](https://www.iana.org/time-zones) / [IANA Wiki](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) |
+| TimeZoneId             | string | | **[obsolete]** If TimeZoneId is supplied, metrics will be displayed as local time in this time zone. Otherwise, metrics will be displayed as local time in user’s default time zone. [IANA time zone id](https://www.iana.org/time-zones) / [IANA Wiki](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) |
 | UploadClient           | string | | Typically this would be the name of your application or service |
 | Appetite               | string |         | ExtremelyHungry, VeryHungry, Hungry, Satisfied, Full, VeryFull ExtremelyFull                                                                   |
 | BloodGlucose           | int    | mg/dL   | Min: 0 Max: 600 |

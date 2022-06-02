@@ -1,3 +1,6 @@
+### This endpoint is planned to be deprecated.
+Please see [v2/metrics](v2-Metrics-Create) for more details.  
+
 #### Endpoint:
   - **/v1/metrics**
     - Testing: https://api.sandbox.trainingpeaks.com/v1/metrics

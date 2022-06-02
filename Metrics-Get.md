@@ -1,3 +1,6 @@
+### This endpoint is planned to be deprecated.
+Please see [v2/metrics](v2-Metrics-Get) for more details. 
+
 #### Endpoint:
 - **/v1/metrics/{metricId:int}**
 - HTTP Method: **GET**
@@ -9,7 +12,7 @@ Testing:
 https://api.sandbox.trainingpeaks.com/v1/metrics/987654321
 
 Production:
-https://api.trainingpeaks.com/v1/987654321
+https://api.trainingpeaks.com/v1/metrics/987654321
 ```
 
 Example:

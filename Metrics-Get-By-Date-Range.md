@@ -1,3 +1,6 @@
+### This endpoint is planned to be deprecated.
+Please see [v2/metrics](v2-Metrics-Get-By-Date-Range) for more details.  
+
 #### Endpoint:
 - **/v1/metrics/{start date}/{end date}**
 - HTTP Method: **GET**
@@ -12,7 +15,7 @@ Testing:
 https://api.sandbox.trainingpeaks.com/v1/metrics/2017-01-01/2017-01-04
 
 Production:
-https://api.trainingpeaks.com/v1/2017-01-01/2017-01-04
+https://api.trainingpeaks.com/v1/metrics/2017-01-01/2017-01-04
 ```
 
 Example:

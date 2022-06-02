@@ -9,7 +9,7 @@
 - View the [File Upload](File-Upload) page for more details
 ### Metrics endpoint (read / write)
 - TimeZoneId will be obsolete field.
-- DateTime information will be exactly how it was uploaded to TrainingPeaks
+- DateTime will not be converted to UTC.
 - We discontinue copying Metrics data from production to sandbox environment
 ***
 

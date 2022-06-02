@@ -29,7 +29,7 @@
 * [**GET** v2/metrics/{start date}/{end date}](v2-Metrics-Get-By-Date-Range)
 * [**GET** v2/metrics/{athlete id}/{start date}/{end date}](v2-Metrics-Get-Athlete-Metrics)
 * [**POST** v2/metrics](v2-Metrics-Create)
-* 
+
 ## Workouts
 * [**GET** v2/workouts/{start date}/{end date}](Workouts-Get)
 * [**GET** v2/workouts/{athlete id}/{start date}/{end date}](Workouts-Get-Athlete-Workouts)

@@ -25,13 +25,12 @@ Example:
     "Stress":"Low",
     "SleepQuality":"Good"
 }
-
-Note:
-
-MetricId: string, unique id for the metrics
-AthleteId: int, TrainingPeaks athlete identifier
-DateTime: DateTime, truncated to the minute
-UploadClient: string
-Metrics: one or more non-null values
 ```
+#### Note:
+- MetricId: string, unique id for the metrics  
+- AthleteId: int, TrainingPeaks athlete identifier  
+- DateTime: Local DateTime as recorded, truncated to the minute  
+- UploadClient: string  
+- Metrics: one or more non-null values  
+
 *Note: Not every field will be returned for every metric, and new fields may be added in the future. It is recommended to check that a key exists before accessing its value.*

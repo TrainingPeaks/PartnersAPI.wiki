@@ -11,7 +11,8 @@ Upload a new device file to a user account.
 * Resource endpoints:**/v3/status/{fileTrackingId}** (returned by Upload File endpoint)
 * HTTP Method: **GET**
 * OAuth Scope Required: **file:read**
-* Returns: FileStatus object 
+* Returns: 
+   * if fileTrackingId is valid, http status code will be 200, and FileStatus object is returned 
 
 ## FileStatus Object
 

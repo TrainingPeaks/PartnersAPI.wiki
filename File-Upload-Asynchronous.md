@@ -12,7 +12,7 @@ Upload a new device file to a user account.
 * HTTP Method: **GET**
 * OAuth Scope Required: **file:read**
 * Returns: 
-   * if fileTrackingId is valid, http status code will be 200, and FileStatus object is returned 
+   * if fileTrackingId is valid, http status code = 200, and FileStatus object is returned 
 
 ## FileStatus Object
 

@@ -31,7 +31,7 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
 | Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
 | Tags | string array | an array of tags for this workout | |
 #### Additional Notes
-* When valid structure is uploaded for bike/run workouts, TotalTimePlanned, TSSPlanned, and IFPlanned values will be ignored.  
+* When valid structure is uploaded for bike/run non-RPE target workouts, TotalTimePlanned, TSSPlanned, and IFPlanned values will be ignored.  
   * For Distance based structured workout for bike/run, not setting speed threshold in athlete's profile will result in empty TotalTimePlanned, TSSPlanned, and IFPlanned.
 * See the [Workout](Workouts-Object) Object for more detail 
 

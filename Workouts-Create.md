@@ -19,10 +19,10 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
 | Title                | string |                                                 |             |            |
 | Description          | string |                                                 |             |            |
 | StartTimePlanned     | string | Date/Time without time zone info                |             | Format: yyyy-MM-dd HH:mm:ss or yyyy-MM-ddTHH:mm:ss |
-| TotalTimePlanned     | double | Hours in decimal form. 2 hours, 30 minute = 2.5 |Max: 99:59:59|            |
+| TotalTimePlanned     | double | Hours in decimal form. 2 hours, 30 minute = 2.5 |Max: 99:59:59| See Additional Notes below |
 | DistancePlanned      | double | meters                                          |Max: 99999999|            |
-| TSSPlanned           | double |                                                 |Max: 9999    |            |
-| IFPlanned            | double |                                                 |Max: 5       |            |
+| TSSPlanned           | double |                                                 |Max: 9999    | See Additional Notes below |
+| IFPlanned            | double |                                                 |Max: 5       | See Additional Notes below |
 | CaloriesPlanned      | double | k/cals                                          |Max: 99999   |            |
 | EnergyPlanned        | double | kilojoules                                      |Max: 99999   |            |
 | ElevationGainPlanned | double | meters                                          |Max: 99999   |            |
@@ -30,8 +30,10 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
 | Hidden               | bool   |                                                 |             | Only available to coaches |
 | Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
 | Tags | string array | an array of tags for this workout | |
-
-See the [Workout](Workouts-Object) Object for more detail 
+#### Additional Notes
+* When valid structure is uploaded for bike/run workouts, TotalTimePlanned, TSSPlanned, and IFPlanned values will be ignored.  
+  * For Distance based structured workout for bike/run, not setting speed threshold in athlete's profile will result in empty TotalTimePlanned, TSSPlanned, and IFPlanned.
+* See the [Workout](Workouts-Object) Object for more detail 
 
 Example:
 ```

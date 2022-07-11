@@ -29,6 +29,7 @@ Allows a coach or athlete to plan workouts on an athlete’s calendar.
 | Locked               | bool   |                                                 |             | Only available to coaches |
 | Hidden               | bool   |                                                 |             | Only available to coaches |
 | Structure            | json string | [Workout Structure Object](Workout-Structure-Object) |    |    |
+| StructureDisplayUnit | string |  | Options: meter, mile, kilometer, yard   | Sets the distance unit used to display in the Workout Builder in TrainingPeaks. (Optional value, meter by default)    |
 | Tags | string array | an array of tags for this workout | |
 #### Additional Notes
 * When valid non-RPE based structure is uploaded for workouts, TotalTimePlanned, TSSPlanned, and IFPlanned values will be ignored.  

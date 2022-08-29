@@ -9,7 +9,7 @@
 ***
 
 ### Upcoming Planned Outages
-* **Production** : July-14-2022 05:30 AM (MDT) - July-14-2022 06:30 AM (MDT) : Database maintenance.  Should be minimal impact with potentially 5 to 10 minutes of degraded performance.
+* **Production** : August-30-2022 06:00 AM (MDT) - August-30-2022 06:30 AM (MDT) : Scheduled maintenance.  
 
 ### Recurring Planned Outages
 * **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh sandbox database with production database. This process takes few hours.   
@@ -19,6 +19,7 @@
 * **Sandbox** : March-05-2022 6:10 PM (MST) - March-07-2022 8:30 AM (MST) : Failed sandbox database refresh.
 
 ### Completed Planned Outages
+* **Production** : July-14-2022 05:30 AM (MDT) - July-14-2022 06:30 AM (MDT) : Database maintenance.  
 * **Production** : April-9-2022 7:00 PM to 11:00 PM (MDT) - System maintenance    
 * **Sandbox** : March-28-2022 11:30 AM (MST) - Failover testing, expecting slight performance degradation.    
 * **Sandbox** : March-23-2022 7:30 AM (MST) - less than 2 hour   

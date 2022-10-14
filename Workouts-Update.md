@@ -6,6 +6,7 @@ Allows a coach or athlete to alter any future workouts that are not completed on
 * Input:
   * [Workout Object](Workouts-Object)
     * The endpoint expects a full workout object; any missing or null fields will be overwritten as null. 
+    * The workout id: Required.
     * The athlete id:  Required.
     * The workout day: Required.
       * The workout day cannot be more than 7 days in the past or more than a year in the future.
@@ -25,6 +26,7 @@ Example of how to format your data.
 
 ``` json
 {
+   "ID": 123456, 
    "AthleteId": "134129",
    "Title": "Example Plan",
    "WorkoutDay": "2017-06-26T12:40:13-06:00",

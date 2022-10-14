@@ -26,7 +26,7 @@ Example of how to format your data.
 
 ``` json
 {
-   "ID": 123456, 
+   "Id": 123456, 
    "AthleteId": "134129",
    "Title": "Example Plan",
    "WorkoutDay": "2017-06-26T12:40:13-06:00",

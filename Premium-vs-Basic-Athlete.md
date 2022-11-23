@@ -10,7 +10,6 @@ The following endpoints require the athlete to be premium. If not they will retu
 * `v2/workouts/{athleteId}/id/{workoutId}/timeinzones`
 * `v2/workouts/{athleteId}/id/{workoutId}/details`
 * `v2/workouts/plan` - must be a coach allowed to plan for the athlete or a premium athletes (Basic athlete can create workout for `today` or in the past)
-* `v2/workouts/wod` - Basic athlete can get planned workout only for `today`
 
 ### Restricted Data
 The following field values are not returned (will be null) for basic athletes for _any_ endpoint that returns workout data:

@@ -21,7 +21,8 @@ Example:
     "Comment": "Test upload public API",
     "Type": "Swim",
     "WorkoutDay": "2020-01-31T00:00:00",
-    "StartTime": "2020-01-31T17:59:59"
+    "StartTime": "2020-01-31T17:59:59",
+    "WorkoutId": 12345678
 }
 ```
 
@@ -47,6 +48,8 @@ Example:
   - Optional comment that will be added to the workout as Post-Activity Comments.
 * Type: string, optional, case insensitive. 
   - Optional sport type that the workout will be set to. When not provided, the type will be read from the file data. Supported types are: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other.  
+* WorkoutId: number, optional
+  - Optional WorkoutId, if the uploaded file needs to be associated with specific planned incomplete workout. 
 
 Please refer to additional information on [WorkoutDay and StartTime override](https://github.com/TrainingPeaks/PartnersAPI/wiki/WorkoutDay-and-StartTime-overrides)
 

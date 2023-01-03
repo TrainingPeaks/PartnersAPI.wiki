@@ -10,6 +10,7 @@ Allows a coach or athlete to alter any future workouts that are not completed on
     * The athlete id:  Required.
     * The workout day: Required.
       * The workout day cannot be more than 7 days in the past or more than a year in the future.
+      * For updating planned start time, please use `StartTimePlanned`
     * The workout type: Required.
       * valid types: swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other
     

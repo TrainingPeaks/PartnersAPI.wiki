@@ -24,4 +24,4 @@ Example POST body:
 }
 ```
 
-Returns: No Content
+Returns: No Content (204)

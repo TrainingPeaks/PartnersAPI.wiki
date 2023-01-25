@@ -49,6 +49,7 @@
 * [**GET** v2/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
 * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
 * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
+* [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
 
 ## Events
 * [**GET** v2/events/next](Event-Get-Next)
@@ -109,6 +110,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * workouts:details
   * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
   * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
+  * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
 
 ## Objects
 * [**Events**](Event-Object)

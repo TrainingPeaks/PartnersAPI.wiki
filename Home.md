@@ -8,6 +8,7 @@
 - **Synchronous endpoints to be deprecated 2023-04-01**
 - View the [File Upload](File-Upload) page for more details
 ### Metrics endpoint (read / write)
+- **Old endpoints to be deprecated 2023-04-03**
 - TimeZoneId will be obsolete field.
 - DateTime will not be converted to UTC.
 - We discontinue copying Metrics data from production to sandbox environment

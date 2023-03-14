@@ -30,7 +30,7 @@ Input data structure example:
 - Data structure with the following fields:
     - MetricId: string, unique id for the metrics
     - AthleteId: int, TrainingPeaks athlete identifier
-    - DateTime: DateTime, truncated to the minute
+    - DateTime: Local DateTime as recorded, with no timezone specification; truncated to the minute
     - UploadClient: string
     - Metrics: one or more non-null values
 

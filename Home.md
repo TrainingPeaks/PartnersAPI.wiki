@@ -9,9 +9,11 @@
 - View the [File Upload](File-Upload) page for more details
 ### Metrics endpoint (read / write)
 - **Old endpoints to be deprecated 2023-04-03**
-- TimeZoneId will be obsolete field.
-- DateTime will not be converted to UTC.
-- We discontinue copying Metrics data from production to sandbox environment
+- TimeZoneId will be obsolete/ignored.
+- DateTime will be treated as a user local time.
+  - Partners should pass it without timezone qualification on input.
+  - It will not be converted to UTC on output.
+- We will discontinue copying Metrics data from production to sandbox environment
 ***
 
 ## API Overview

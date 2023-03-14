@@ -42,7 +42,7 @@ Example:
 #### Note:
 - MetricId: string, unique id for the metrics  
 - AthleteId: int, TrainingPeaks athlete identifier  
-- DateTime: Local DateTime as recorded, truncated to the minute  
+- DateTime: Local DateTime as recorded, with no timezone specification; truncated to the minute
 - UploadClient: string  
 - Metrics: one or more non-null values  
 

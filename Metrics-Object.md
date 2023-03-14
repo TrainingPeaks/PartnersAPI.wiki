@@ -5,7 +5,7 @@
 |------------------------|--------|---------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | MetricId               | int    | | |
 | AthleteId              | int    | | |
-| DateTime               | datetime | | User-local datetime without timezone qualification. Will be truncated to the minute. |
+| DateTime               | datetime | | Local datetime as reported, without timezone qualification. Will be truncated to the minute. |
 | UploadClient           | string | | Typically this would be the name of your application or service |
 | Appetite               | string |         | ExtremelyHungry, VeryHungry, Hungry, Satisfied, Full, VeryFull ExtremelyFull                                                                   |
 | BloodGlucose           | int    | mg/dL   | Min: 0 Max: 600 |

@@ -57,7 +57,7 @@ Example:
 | TotalTimePlanned | float | decimal hours | |
 | WorkoutDay | datetime | Date, local time | |
 | WorkoutFileFormats | string array | | an array of supported export formats for this workout |
-| WorkoutType | string | | swim, bike, run, x-train, mtb, strength, xc-ski, rowing, walk, other | 
+| WorkoutType | string | | swim, bike, run, walk, mtb, xc-ski, rowing, brick, x-train, race, day off, strength, custom, other | 
 | Url | string | | (read-only) Direct URL to the workout. If opened in mobile device with TrainingPeaks app, workout should be opened in the app. | 
 
 ### Additional Properties For Premium Athletes

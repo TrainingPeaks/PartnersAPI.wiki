@@ -13,7 +13,7 @@ The following endpoints require the athlete to be premium. If not they will retu
 * `v2/workouts/plan` - must be a coach allowed to plan for the athlete or a premium athletes (Basic athlete can create workout for `today` or in the past)
 
 ### Restricted Data
-The following field values are not returned (will be null) for basic athletes for _any_ endpoint that returns workout data:
+The following field values are not returned (will be null) for basic athletes for _any_ endpoint that returns workout data. They will also be ignored if they're passed into any workout PUT or POST endpoint.
 
 * Calories
 * CaloriesPlanned

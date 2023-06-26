@@ -14,7 +14,7 @@
 ## Completed API Changes
 
 ### Workout ID changes from Int32 to Int64
-- Old v1 workout endpoints deprecated and removed 4/2023
+- Old v1 workout endpoints deprecated and removed 5/2023
 - No more changes planned
 - View the [Workout ID Changes](Workout-ID-Changes) page for more details.
 

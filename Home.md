@@ -1,8 +1,8 @@
 # TrainingPeaks Public API
 
-> ## Upcoming API Changes and Maintenance
-> See the [Maintenance and Outages](Maintenance-and-Outages) page
+## Upcoming API Changes and Maintenance
 
+See the [Maintenance and Outages](Maintenance-and-Outages) page for planned maintenance.
 
 ## API Overview
 

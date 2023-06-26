@@ -1,9 +1,5 @@
 
-># Warning
->This synchronous file upload endpoint will be deprecated on 2023-04-01
->Please migrate to use [asynchronous file uploads](File-Upload-Asynchronous) instead
-
-Upload a new device file to a user account.
+`Deprecated 6/2023. Synchronous file uploads are no longer available.`
 
 * Resource endpoint: **/v2/file/synchronous**
 * HTTP Method: **POST**

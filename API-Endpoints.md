@@ -73,9 +73,6 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * file:write
   * [**POST** v3/file](File-Upload)
 * metrics:read
-  * [**GET** v1/metrics/{metric id}](Metrics-Get)
-  * [**GET** v1/metrics/{start date}/{end date}](Metrics-Get-By-Date-Range)
-  * [**GET** v1/metrics/{athlete id}/{start date}/{end date}](Metrics-Get-Athlete-Metrics)
   * [**GET** v2/metrics/{metric id}](v2-Metrics-Get)
   * [**GET** v2/metrics/{start date}/{end date}](v2-Metrics-Get-By-Date-Range)
   * [**GET** v2/metrics/{athlete id}/{start date}/{end date}](v2-Metrics-Get-Athlete-Metrics)

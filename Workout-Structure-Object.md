@@ -1,5 +1,6 @@
 ## Workout Structure Format:
 
+
 Example JSON: 
 ```json
 {
@@ -133,3 +134,4 @@ Example JSON:
     - Target Intensity Value will also be present.
     - The MinValue and MaxValue target intensities are optional.
     - When the MinValue and MaxValue targets intensities are provided, the Value should always be the midpoint.
+    - When you POST or PUT a workout with a `structure` value, we will compute planned distance, duration, and TSS from the sum of the structure steps, if sufficient data is available. These computed values from structure will override the original values in the distance, duration, and TSS fields.

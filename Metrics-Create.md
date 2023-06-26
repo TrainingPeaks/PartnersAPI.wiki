@@ -1,4 +1,4 @@
-### This endpoint is planned to be deprecated.
+### This endpoint is obsolete.
 Please see [v2/metrics](v2-Metrics-Create) for more details.  
 
 #### Endpoint:

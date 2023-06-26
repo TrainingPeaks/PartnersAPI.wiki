@@ -18,12 +18,6 @@
 ## File
 * [**POST** v3/file](File-Upload)
 
-## Metrics (will be obsolete soon)
-* [**GET** v1/metrics/{metric id}](Metrics-Get)
-* [**GET** v1/metrics/{start date}/{end date}](Metrics-Get-By-Date-Range)
-* [**GET** v1/metrics/{athlete id}/{start date}/{end date}](Metrics-Get-Athlete-Metrics)
-* [**POST** v1/metrics](Metrics-Create)
-
 ## Metrics
 * [**GET** v2/metrics/{metric id}](v2-Metrics-Get)
 * [**GET** v2/metrics/{start date}/{end date}](v2-Metrics-Get-By-Date-Range)

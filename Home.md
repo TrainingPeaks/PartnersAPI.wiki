@@ -1,20 +1,8 @@
 # TrainingPeaks Public API
 
-## Upcoming API Changes
-### Workout ID changes from Int32 to Int64
-- **Old endpoints to be deprecated 2022-11-15**
-- View the [Workout ID Changes](Workout-ID-Changes) page for more details.
-### File upload changes from synchronous to asynchronous
-- **Synchronous endpoints to be deprecated 2023-04-01**
-- View the [File Upload](File-Upload) page for more details
-### Metrics endpoint (read / write)
-- **Old endpoints to be deprecated 2023-04-03**
-- TimeZoneId will be obsolete/ignored
-- DateTime will be treated as a user-local time
-  - Partners should pass it without timezone qualification on input
-  - It will not be converted to UTC on output
-- We will discontinue copying Metrics data from production to sandbox environment
-***
+> ## Upcoming API Changes and Maintenance
+> See the [Maintenance and Outages](Maintenance-and-Outages) page
+
 
 ## API Overview
 

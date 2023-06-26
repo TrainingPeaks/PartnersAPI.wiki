@@ -1,17 +1,36 @@
-### Upcoming API Changes
-#### Workout ID changes from Int32 to Int64
-- **Old endpoints to be deprecated 2022-11-15**  
+### Recurring Planned Outages
+* **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh the sandbox database from the production database. This process takes a few hours.   
+
+---
+
+## Upcoming API Changes
+- No upcoming API changes planned
+
+## Upcoming Maintenance Downtime
+- No upcoming downtime planned
+
+---
+
+## Completed API Changes
+
+### Workout ID changes from Int32 to Int64
+- Old v1 workout endpoints deprecated and removed 4/2023
+- No more changes planned
 - View the [Workout ID Changes](Workout-ID-Changes) page for more details.
+
 #### File upload changes from synchronous to asynchronous
-- **Synchronous endpoints to be deprecated 2023-04-01**  
+- Old synchronous file upload v2 endpoints deprecated and removed 6/2023
 - View the [File Upload](File-Upload) page for more details
 
-***
+### Metrics endpoint (read / write)
+- Old v1 metrics endpoints deprecated and removed 6/2023
+- DateTime is always treated as as a user-local time
+  - Partners should pass it without timezone qualification on input
+  - It will not be converted to UTC on output
+  - TimeZoneId is ignored
+- We are no longer copying Metrics data from production to sandbox environment
 
-### Upcoming Planned Outages
-
-### Recurring Planned Outages
-* **Sandbox** : Every Saturday at 6:00 PM (MST). We refresh sandbox database with production database. This process takes few hours.   
+---
 
 ### Unplanned Outages
 * **Production** : September-15-2022 09:15 AM (MST) - September-15-2022 09:35 AM (MST) : Database - unexpected lock.

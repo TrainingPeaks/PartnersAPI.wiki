@@ -1,12 +1,12 @@
 
 ## Workout ID changes from Int32 to Int64
 
-### Old endpoints will be deprecated 2022-11-15
+`Completed, 4/2022 to 5/2023`
+
+### Old v1 workout endpoints have been removed and deprecated
 
 - WorkoutId, and a few related identifiers, will change from from 32 bit integers to 64 bit integers
 - Existing workout IDs will remain as 32 bit integers, and new workout IDs will begin to exceed 32 bits sometime after 2022-11-15
-- New workout endpoint versions will be available by 2022-04-01
-- Old endpoints will be deprecated on or after 2022-11-15
 
 ### The following identifiers are changing from 32 bit to 64 bit integers
 

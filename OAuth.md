@@ -95,6 +95,20 @@ Scopes are not inclusive. For example `workouts:details` does not imply or inclu
 ### Tools
 * If you are using curl to test Oauth flow, please use -d option for POST instead of --data-urlencode, and pass pre-urlencoded value to `code` and `redirect_uri` 
 
+Here's a curl example:
+
+```bash
+
+curl \
+    -k \
+    -d "client_id=${client_id}" \
+    -d "client_secret=${client_secret}" \
+    -d "code=${url_encoded_code}" \
+    -d "redirect_uri=${url_encoded_redirect_uri}" \
+    -d "grant_type=authorization_code" \
+    https://oauth.sandbox.trainingpeaks.com/oauth/token
+```
+
 ### Creating test users in sandbox
 Our sandbox environment will be refreshed over the weekend, so please be aware that the accounts created in sandbox will be removed at the same time.  
 * To create a new athlete, please go to https://home.sandbox.trainingpeaks.com/signup?partner={clientIdentifier}

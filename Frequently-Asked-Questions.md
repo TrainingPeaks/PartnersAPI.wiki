@@ -8,6 +8,9 @@
 > Once you have completed development using our UAT environment, please contact us in [this form](https://api.trainingpeaks.com/support/request).  We will promote your credentials after validating the data.  Please see [this page](https://github.com/TrainingPeaks/PartnersAPI/wiki/Pre-Production-Validation) to see what we validate.  
 > In order to point to production system, please refer to our [oauth page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems) and [endpoint page](https://github.com/TrainingPeaks/PartnersAPI/wiki/API-Endpoints).
 
+### What is the API rate limit?
+> We don't have a preset hard limit on API usage. But, we do ask that you attempt to minimize any potentially disruptive impact on our systems. If your application has a few hundred users, and you're reading and writing data only as needed, then that will be well within our normal expectations. If you have a much larger user base, or you are performing large batch operations, then please contact us to discuss your expected access patterns.
+
 ### Why is the data in sandbox different from production?
 > We refresh sandbox environment weekly over the weekend from production.  All modifications made during the week will only be in the environment you are modifying in.  
 

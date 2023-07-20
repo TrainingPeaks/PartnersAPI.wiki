@@ -56,14 +56,14 @@ The application must make an HTTPS POST request to the token URL passing the fol
     | `redirect_uri` | URI must match the redirect_uri used in the initial step |
     | `client_secret` | Unique client secret obtained from TrainingPeaks |
 
-> **invalid_request errors**    
-> If you receive an invalid_request error message, then the most likely causes are:
-> - incorrect content-type encoding
-> - missing or incorrect parameters
-> - incorrect grant_type
-> - redirect_uri does not exactly match the redirect_uri that was used in step 1
-> - incorrect client_secret
-> - expired code (if you are making the token request some time after receiving the initial code)
+ ### invalid_request errors  
+    - If you receive an invalid_request error message during this step, then the most likely causes are:
+    - incorrect content-type encoding
+    - missing or incorrect parameters
+    - incorrect grant_type
+    - redirect_uri does not exactly match the redirect_uri that was used in step 1
+    - incorrect client_secret
+    - expired code (if you are making the token request some time after receiving the initial code)
 
 6. The TrainingPeaks OAuth server will return a JSON object with the access token, refresh token, access token expiration in seconds, and the granted scopes. The response will looks similar to the following:
 

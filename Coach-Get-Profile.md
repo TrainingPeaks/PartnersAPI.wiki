@@ -1,7 +1,7 @@
 #### Endpoint:
   - **/v1/coach/profile**
   - HTTP Method: **GET**
-  - Required Scope: **coach:athlete**
+  - Required Scope: **coach:athletes**
 
 Example:
 ```

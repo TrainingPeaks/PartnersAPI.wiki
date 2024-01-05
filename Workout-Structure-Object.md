@@ -1,6 +1,9 @@
 ## Workout Structure Format:
 
 
+> Note: Structure should be sent as a JSON string, but it is expanded in the example blow
+
+
 Example JSON: 
 ```json
 {

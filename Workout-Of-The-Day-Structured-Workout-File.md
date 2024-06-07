@@ -9,6 +9,8 @@ Returns a structured workout file for the specified workout id in the specified 
 **Points to note:**
 - The endpoint [/v2/workouts/wod/{date}](Workout-Of-The-Day-Get) will return a list of valid file formats, specific to that workout.
 - The workout **MUST** be structured.
+> - Workouts without structure will return a 400 status code with the message: `Workout has no structure`
+> - Workouts requested with an incorrect file type will return a 400 status code with the message: `"Workout cannot be exported to format: '{format}'."`
 
 Example:
 ```

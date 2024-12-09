@@ -2,10 +2,10 @@
 > Please use [this form](https://api.trainingpeaks.com/request-access) to contact us. We will personally evaluate each requests and we will get back to you as soon as we are able to.  At this time, we are not accepting any API requests for personal use. 
  
 ### How to contact TrainingPeaks for support?
-> Please use [this form](https://api.trainingpeaks.com/support/request) to contact us, and we will get back to you as soon as we are able to.
+> Please use [this form](https://sportsbrands.atlassian.net/servicedesk/customer/portal/2) to contact us, and we will get back to you as soon as we are able to.
 
 ### How do I get my API credentials to production?
-> Once you have completed development using our UAT environment, please contact us in [this form](https://api.trainingpeaks.com/support/request).  We will promote your credentials after validating the data.  Please see [this page](https://github.com/TrainingPeaks/PartnersAPI/wiki/Pre-Production-Validation) to see what we validate.  
+> Once you have completed development using our UAT environment, please contact us in [this form](https://sportsbrands.atlassian.net/servicedesk/customer/portal/2).  We will promote your credentials after validating the data.  Please see [this page](https://github.com/TrainingPeaks/PartnersAPI/wiki/Pre-Production-Validation) to see what we validate.  
 > In order to point to production system, please refer to our [oauth page](https://github.com/TrainingPeaks/PartnersAPI/wiki#test-and-production-systems) and [endpoint page](https://github.com/TrainingPeaks/PartnersAPI/wiki/API-Endpoints).
 
 ### What is the API rate limit?

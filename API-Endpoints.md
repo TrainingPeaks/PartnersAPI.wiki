@@ -19,7 +19,6 @@
 * [**POST** v3/file](File-Upload)
 
 ## Metrics
-* [**GET** v2/metrics/{metric id}](v2-Metrics-Get)
 * [**GET** v2/metrics/{start date}/{end date}](v2-Metrics-Get-By-Date-Range)
 * [**GET** v2/metrics/{athlete id}/{start date}/{end date}](v2-Metrics-Get-Athlete-Metrics)
 * [**POST** v2/metrics](v2-Metrics-Create)

@@ -19,7 +19,7 @@ https://api.trainingpeaks.com/v1/webhook/subscriptions
 
 | Name             | Type   | Description      |
 |----------------------|--------|-------------|
-| PersonId             | int    | ID of the person you wish to receive webhooks for
+| AthleteId            | int    | ID of the person you wish to receive webhooks for
 
 #### Example Query Parameter Request
 **GET** https://api.trainingpeaks.com/v1/webhook/subscriptions?AthleteId=54321

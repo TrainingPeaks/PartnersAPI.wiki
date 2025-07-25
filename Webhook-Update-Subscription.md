@@ -31,9 +31,9 @@ https://api.trainingpeaks.com/v1/webhook/subscriptions/{subscription-id}
 
 ### Valid EventTypes:
 ```
-workout-create
-workout-update
-workout-delete
+workout-created
+workout-updated
+workout-deleted
 ```
 
 ## Response

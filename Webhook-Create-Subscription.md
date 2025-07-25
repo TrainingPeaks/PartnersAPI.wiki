@@ -19,7 +19,7 @@ https://api.trainingpeaks.com/v1/webhook/subscriptions
 ``` json
 {
     "AthleteId": 54321,
-    "EventType": "workout-create",
+    "EventType": "workout-created",
     "WebhookUrl": "https://api.mycompany.com/callback"
 }
 ```
@@ -31,9 +31,9 @@ https://api.trainingpeaks.com/v1/webhook/subscriptions
 
 ### Valid EventTypes:
 ```
-workout-create
-workout-update
-workout-delete
+workout-created
+workout-updated
+workout-deleted
 ```
 
 ## Response

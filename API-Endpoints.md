@@ -44,6 +44,12 @@
 * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
 * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
 
+## Webhooks `Early Access`
+* [**POST** v1/webhook/subscriptions](Webhook-Create-Subscription)
+* [**GET** v1/webhook/subscriptions](Webhook-Get-Subscriptions)
+* [**PUT** v1/webhook/subscriptions/{subscription-id}](Webhook-Update-Subscription)
+* [**DELETE** v1/webhook/subscriptions/{subscription-id}](Webhook-Delete-Subscription)
+
 ## Events
 * [**GET** v2/events/next](Event-Get-Next)
 * [**GET** v2/events/{date}](Event-Get-By-Date)
@@ -78,6 +84,12 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * metrics:write
   * [**POST** v1/metrics](Metrics-Create)  
   * [**POST** v2/metrics](v2-Metrics-Create)  
+* webhook:read-subscriptions
+  * [**GET** v1/webhook/subscriptions](Webhook-Get-Subscriptions)
+* webhook:write-subscriptions
+  * [**POST** v1/webhook/subscriptions](Webhook-Create-Subscription)
+  * [**PUT** v1/webhook/subscriptions/{subscription-id}](Webhook-Update-Subscription)
+  * [**DELETE** v1/webhook/subscriptions/{subscription-id}](Webhook-Delete-Subscription)
 * workouts:plan
   * [**POST** v2/workouts/plan](Workouts-Create)
   * [**PUT** v2/workouts/plan/{id}](Workouts-Update)
@@ -101,6 +113,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
   * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
   * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
+
 
 ## Objects
 * [**Events**](Event-Object)

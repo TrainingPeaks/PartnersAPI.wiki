@@ -1,5 +1,5 @@
 # Update Subscription
-Update a webhook subscription
+Update a Webhook subscription
 
 * Resource endpoint: **v1/webhook/subscriptions/{subscription-id}**
 * HTTP Method: **PUT**
@@ -26,8 +26,8 @@ https://api.trainingpeaks.com/v1/webhook/subscriptions/{subscription-id}
 | Property             | Type   | Description      |
 |----------------------|--------|-------------|
 | EventType            | string | See below for valid types  |
-| WebhookUrl           | string | The URL which will receive a POST upon an event matching the EventType occuring |
-| Active               | bool    | webhook calls will only be made when this is true
+| WebhookUrl           | string | The URL which will receive a POST upon an event matching the EventType occurring |
+| Active               | bool    | Webhook calls will only be made when this is true
 
 ### Valid EventTypes:
 ```

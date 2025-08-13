@@ -3,20 +3,20 @@
   - HTTP Method: **PUT**
   - Required Scope: **zones:write**
   - Input:
-  * [Speed Zones Object](Speed-Zones-Object)
-    * The endpoint expects a speed zones object.
-    * Workout type id: Required.
-    * Athlete id:  Required.
-    * To update speed zones:
-      * The speed zones can be updated 3 ways:
-        * Zones array
-        * Calculator id
-          * Threshold and distance is required
-        * Custom calculator id
-          * Threshold and distance is required
-          * Id can be retrieved via the [/v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators) endpoint
-    * To update the threshold value only:
-        * Threshold value isequired.
+    * [Speed Zones Object](Speed-Zones-Object)
+        * The endpoint expects a speed zones object.
+        * Workout type id: Required.
+        * Athlete id:  Required.
+        * To update speed zones:
+        * The speed zones can be updated 3 ways:
+            * Zones array
+            * Calculator id
+            * Threshold and distance is required
+            * Custom calculator id
+            * Threshold and distance is required
+            * Id can be retrieved via the [/v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators) endpoint
+        * To update the threshold value only:
+            * Threshold value isequired.
     * Accepts multiple speed zones objects per request
 
 ```

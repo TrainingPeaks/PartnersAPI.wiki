@@ -3,13 +3,13 @@
 
 ## Athletes
 * [**GET** v1/athlete/profile](Athlete-Get-Profile)
-* [**GET** v1/athlete/zones](Athlete-Get-Zones)
-* [**GET** v1/athlete/zones/{zone type}](Athlete-Get-Zones-by-Type)
+* [**GET** v1/athlete/zones](Athlete-Get-Zones) `Deprecated`
+* [**GET** v1/athlete/zones/{zone type}](Athlete-Get-Zones-by-Type) `Deprecated`
 
 ## Coaches
 * [**GET** v1/coach/athletes](Coach-Get-Athletes)
-* [**GET** v1/coach/athletes/zones](Coach-Get-Athlete-Zones)
-* [**GET** v1/coach/athletes/zones/{zone type}](Coach-Get-Athlete-Zones-by-Type)
+* [**GET** v1/coach/athletes/zones](Coach-Get-Athlete-Zones) `Deprecated`
+* [**GET** v1/coach/athletes/zones/{zone type}](Coach-Get-Athlete-Zones-by-Type) `Deprecated`
 * [**GET** v1/coach/assistants](Coach-Get-Assistants)
 * [**GET** v1/coach/assistants/{assistant id}](Coach-Get-Assistant)
 * [**GET** v1/coach/assistants/{assistant id}/athletes](Coach-Get-Assistant-Athletes)
@@ -55,17 +55,26 @@
 * [**GET** v2/events/{date}](Event-Get-By-Date)
 * [**POST** v2/events](Event-Create)
 
+## Zones
+* [**GET** v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators)
+* [**GET** v1/athletes/{athlete id}/zones/heartrate](Athlete-Get-Heart-Rate-Zones)
+* [**GET** v1/athletes/{athlete id}/zones/power](Athlete-Get-Power-Zones)
+* [**GET** v1/athletes/{athlete id}/zones/speed](Athlete-Get-Speed-Zones)
+* [**PUT** v1/athletes/{athlete id}/zones/heartrate](Athlete-Put-Heart-Rate-Zones)
+* [**PUT** v1/athletes/{athlete id}/zones/power](Athlete-Put-Power-Zones)
+* [**PUT** v1/athletes/{athlete id}/zones/speed](Athlete-Put-Speed-Zones)
+
 ## SCOPES
 Note: Scopes are not inclusive. For example `workouts:details` does not imply or include `workouts:read`
 
 * athlete:profile
   * [**GET** v1/athlete/profile](Athlete-Get-profile)
-  * [**GET** v1/athlete/zones](Athlete-Get-Zones)
-  * [**GET** v1/athlete/zones/{zone type}](Athlete-Get-Zones-by-Type)
+  * [**GET** v1/athlete/zones](Athlete-Get-Zones) `Deprecated`
+  * [**GET** v1/athlete/zones/{zone type}](Athlete-Get-Zones-by-Type) `Deprecated`
 * coach:athletes
   * [**GET** v1/coach/athletes](Coach-Get-Athletes)
-  * [**GET** v1/coach/athletes/zones](Coach-Get-Athlete-Zones)
-  * [**GET** v1/coach/athletes/zones/{zone type}](Coach-Get-Athlete-Zones-by-Type)
+  * [**GET** v1/coach/athletes/zones](Coach-Get-Athlete-Zones) `Deprecated`
+  * [**GET** v1/coach/athletes/zones/{zone type}](Coach-Get-Athlete-Zones-by-Type) `Deprecated`
   * [**GET** v1/coach/assistants](Coach-Get-Assistants)
   * [**GET** v1/coach/assistants/{assistant id}](Coach-Get-Assistant)
   * [**GET** v1/coach/assistants/{assistant id}/athletes](Coach-Get-Assistant-Athletes)
@@ -113,9 +122,20 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
   * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
   * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
-
+* zones:read
+  * [**GET** v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators)
+  * [**GET** v1/athletes/{athlete id}/zones/heartrate](Athlete-Get-Heart-Rate-Zones)
+  * [**GET** v1/athletes/{athlete id}/zones/power](Athlete-Get-Power-Zones)
+  * [**GET** v1/athletes/{athlete id}/zones/speed](Athlete-Get-Speed-Zones)
+* zones:write
+  * [**PUT** v1/athletes/{athlete id}/zones/heartrate](Athlete-Put-Heart-Rate-Zones)
+  * [**PUT** v1/athletes/{athlete id}/zones/power](Athlete-Put-Power-Zones)
+  * [**PUT** v1/athletes/{athlete id}/zones/speed](Athlete-Put-Speed-Zones)
 
 ## Objects
 * [**Events**](Event-Object)
 * [**Metrics**](Metrics-Object)
 * [**Workouts**](Workouts-Object)
+* [**Heart Rate Zones**](Heart-Rate-Zones-Object)
+* [**Power Zones**](Power-Zones-Object)
+* [**Speed Zones**](Speed-Zones-Object)

@@ -3,20 +3,23 @@
   - HTTP Method: **PUT**
   - Required Scope: **zones:write**
   - Input:
-    * [Speed Zones Object](Speed-Zones-Object)
-        * The endpoint expects a speed zones object.
-        * Workout type id: Required.
-        * Athlete id:  Required.
-        * To update speed zones:
-        * The speed zones can be updated 3 ways:
-            * Zones array
-            * Calculator id
-            * Threshold and distance is required
-            * Custom calculator id
-            * Threshold and distance is required
-            * Id can be retrieved via the [/v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators) endpoint
-        * To update the threshold value only:
-            * Threshold value isequired.
+    * The endpoint expects a [Speed Zones Object](Speed-Zones-Object)
+    * Workout type id: Required
+    * Athlete id:  Required
+    * To update speed zones (3 ways):
+        * Zones array
+        * Calculator id
+            * Threshold is required
+            * Distance is required for calculator ids: 1, 3, 4, 10
+                * Valid distances for calculator id 1: 5km, 10km
+                * Valid distances for calculator id 3: 1000yd, 1000m
+                * Valid distances for calculator id 4: 3km, 5km, 10km
+                * Valid distances for calculator id 10: 3km, 5km, 1 mile, half marathon, marathon
+        * Custom calculator id
+            * Threshold value is required
+            * Custom calculator id can be retrieved via the [/v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators) endpoint
+    * To update the threshold value only:
+        * Threshold value is required
     * Accepts multiple speed zones objects per request
 
 ```
@@ -95,48 +98,37 @@ Example of how to format your data:
     },
     //update via custom calculator id
     {
-        "Threshold": 170,
+        "Threshold": 170.0,
         "WorkoutTypeId": 1,
-        "CustomCalculatorId": 100,
-        "Distance": 2
+        "CustomCalculatorId": 100
     },
     //update via zones array
     {
         "Zones": [
             {
-                "Label": "Zone 1: Recovery",
-                "Maximum": 138,
-                "Minimum": 0
+                "Label": "Zone 1",
+                "Maximum": 136.0,
+                "Minimum": 127.5
             },
             {
-                "Label": "Zone 2: Aerobic",
-                "Maximum": 150,
-                "Minimum": 139
+                "Label": "Zone 2",
+                "Maximum": 153.0,
+                "Minimum": 136.0
             },
             {
-                "Label": "Zone 3: Tempo",
-                "Maximum": 158,
-                "Minimum": 151
+                "Label": "Zone 3",
+                "Maximum": 161.5,
+                "Minimum": 153.0
             },
             {
-                "Label": "Zone 4: SubThreshold",
-                "Maximum": 169,
-                "Minimum": 159
+                "Label": "Zone 4",
+                "Maximum": 170.0,
+                "Minimum": 161.5
             },
             {
-                "Label": "Zone 5A: SuperThreshold",
-                "Maximum": 174,
-                "Minimum": 170
-            },
-            {
-                "Label": "Zone 5B: Aerobic Capacity",
-                "Maximum": 179,
-                "Minimum": 175
-            },
-            {
-                "Label": "Zone 5C: Anaerobic Capacity",
-                "Maximum": 255,
-                "Minimum": 180
+                "Label": "Zone 5",
+                "Maximum": 1698.3,
+                "Minimum": 170.0
             }
         ],
         "Threshold": 170.0,

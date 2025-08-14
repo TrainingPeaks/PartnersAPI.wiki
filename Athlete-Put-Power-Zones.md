@@ -3,20 +3,18 @@
   - HTTP Method: **PUT**
   - Required Scope: **zones:write**
   - Input:
-    * [Power Zones Object](Power-Zones-Object)
-        * The endpoint expects a power zones object.
-        * Workout type id: Required.
-        * Athlete id:  Required.
-        * To update power zones:
-        * The power zones can be updated 3 ways:
-            * Zones array
-            * Calculator id
+    * The endpoint expects a [Power Zones Object](Power-Zones-Object)
+    * Workout type id: Required
+    * Athlete id:  Required
+    * To update power zones (3 ways):
+        * Zones array
+        * Calculator id
             * Threshold value is required
-            * Custom calculator id
+        * Custom calculator id
             * Threshold value is required
-            * Id can be retrieved via the [/v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators) endpoint
-        * To update the threshold value only:
-            * Threshold: Required.
+            * Custom calculator id can be retrieved via the [/v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators) endpoint
+    * To update the threshold value only:
+        * Threshold value is required
     * Accepts multiple power zones objects per request
 
 ```

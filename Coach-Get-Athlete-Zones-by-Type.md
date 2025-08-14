@@ -1,3 +1,9 @@
+#### Deprecation Notice
+**This endpoint is deprecated. Please migrate to the following endpoints:**
+- [v1/athletes{athlete id}/zones/heartrate](Athlete-Get-Heart-Rate-Zones) 
+- [v1/athletes{athlete id}/zones/power](Athlete-Get-Power-Zones) 
+- [v1/athletes{athlete id}/zones/speed](Athlete-Get-Speed-Zones) 
+
 #### Endpoint:
   - **/v1/coach/athletes/{athlete_id}/zones/{zone_type}**
   - HTTP Method: **GET**

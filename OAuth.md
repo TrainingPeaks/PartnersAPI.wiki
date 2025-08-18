@@ -20,7 +20,7 @@ There are many [OAuth2 client libraries](http://oauth.net/2/) available for you 
 ## Authenticating Your Application on Behalf of a User
 To access resources on behalf of a user, your application needs to get explicit permission from the user via a 3-legged authentication flow:
 
-1. Make GET request to authorize endpoint with following parameters.  Each of the parameter values should be urlencoded.  The user should be redirected to the TrainingPeaks authentication flow.
+1. Redirect the user via GET request to the TrainingPeaks authorize endpoint with following parameters.  Each of the parameter values should be urlencoded.
 
     | Parameter | Value |
     | :-- | -- |
@@ -39,13 +39,15 @@ To access resources on behalf of a user, your application needs to get explicit 
     GET https://oauth.sandbox.trainingpeaks.com/OAuth/Authorize?response_type=code&client_id=my_client_identifier&scope=workouts%3Aread%20athlete%3Aprofile&redirect_uri=https%3A%2F%2Ftest_url.com%2Fcallback 
     ```
     
-2. If the user is not logged in, they will be asked to enter their username and password and upon successful login  the workflow will continue.
+2. If the user is not logged in, they will be asked to enter their username and password, and upon successful login the workflow will continue.
 
-3. The requested scopes will be granted by the who will be prompted with a screen to approve the scopes you application is requesting.
+3. The user will be prompted with a screen to approve the scopes you application is requesting.
 
-4. Once scopes are granted, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter. For example: http://example_site.com/access?code=ABC123. The authorization code returned expires in 60 minutes or the next step will fail. **Important** the code passed to your application will be _url encoded_ and typically must be _url decoded_ before being passed in the next step.
+4. Once the user has approved the requested scopes, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter.
+  - For example: http://example_site.com/access?code=ABC123. The authorization code returned expires in 60 minutes or the next step will fail.
+  - **Important** the code passed to your application will be _url encoded_ and typically must be _url decoded_ before being passed in the next step.
 
-5. Last step is for your application to exchange the authorization code for access and refresh tokens.
+5. The last step is for your application to exchange the authorization code for access and refresh tokens.
 The application must make an HTTPS POST request to the token URL passing the following parameters in the body. The content-type needs to be `application/x-www-form-urlencoded`:
 
     | Parameter | Value |

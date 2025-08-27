@@ -76,7 +76,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** {v1/athletes/{athlete id}/applied-plans?date={date}](Athlete-Get-Applied-Plans)
 * applied-plans:write
   * [**POST** {v1/athletes/{athlete id}/applied-plans](Athlete-Post-Applied-Plans)
-  * [**DELETE** {v1/athletes/{athlete id}/applied-plans}/{applied plan id}](Athlete-Delete-Applied-Plans)
+  * [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans)
 * athlete:profile
   * [**GET** v1/athlete/profile](Athlete-Get-profile)
   * [**GET** v1/athlete/zones](Athlete-Get-Zones) `Deprecated`

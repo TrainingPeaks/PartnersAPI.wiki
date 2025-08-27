@@ -37,19 +37,3 @@ Example:
     }
 ]
 ```
-
-Valid StartType values 
-
-```
-StartDate = 1,            
-Event = 2,                
-EndDate = 3, 
-Live = 4,
-LiveStaticStartDate = 5
-```
-
-- TargetDate used as StartDate
-- TargetDate will default to event date if indicated by the training plan, else used as 
-- TargetDate used as EndDate
-- StartDate and EndDate will be set as indicated by the dynamic training plan. If no dates are specified on the training plan, TargetDate will be used for either null. value.
-- TargetDate used as StartDate

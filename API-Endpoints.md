@@ -26,7 +26,7 @@
 ## Plans
 * [**GET** {v1/athletes/{athlete id}/applied-plans?date={date}](Athlete-Get-Applied-Plans)
 * [**POST** {v1/athletes/{athlete id}/applied-plans](Athlete-Post-Applied-Plans)
-* [**DELETE** {v1/athletes/{athlete id}/applied-plans}/{applied plan id}](Athlete-Delete-Applied-Plans)
+* [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans)
 
 ## Workouts
 * [**GET** v2/workouts/{start date}/{end date}](Workouts-Get)

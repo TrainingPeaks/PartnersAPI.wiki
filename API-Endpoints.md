@@ -23,10 +23,10 @@
 * [**GET** v2/metrics/{athlete id}/{start date}/{end date}](v2-Metrics-Get-Athlete-Metrics)
 * [**POST** v2/metrics](v2-Metrics-Create)
 
-## Plans
+<!-- ## Plans
 * [**GET** {v1/athletes/{athlete id}/applied-plans?date={date}](Athlete-Get-Applied-Plans)
 * [**POST** {v1/athletes/{athlete id}/applied-plans](Athlete-Post-Applied-Plans)
-* [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans)
+* [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans) -->
 
 ## Workouts
 * [**GET** v2/workouts/{start date}/{end date}](Workouts-Get)
@@ -72,11 +72,11 @@
 ## SCOPES
 Note: Scopes are not inclusive. For example `workouts:details` does not imply or include `workouts:read`
 
-* applied-plans:read
+<!-- * applied-plans:read
   * [**GET** {v1/athletes/{athlete id}/applied-plans?date={date}](Athlete-Get-Applied-Plans)
 * applied-plans:write
   * [**POST** {v1/athletes/{athlete id}/applied-plans](Athlete-Post-Applied-Plans)
-  * [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans)
+  * [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans) -->
 * athlete:profile
   * [**GET** v1/athlete/profile](Athlete-Get-profile)
   * [**GET** v1/athlete/zones](Athlete-Get-Zones) <!-- `Deprecated` -->

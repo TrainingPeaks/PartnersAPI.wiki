@@ -23,10 +23,16 @@
 * [**GET** v2/metrics/{athlete id}/{start date}/{end date}](v2-Metrics-Get-Athlete-Metrics)
 * [**POST** v2/metrics](v2-Metrics-Create)
 
+## Nutrition
+* [**GET** v1/athletes/{athlete id}/nutrition](Athlete-Get-Nutrition)
+* [**POST** v1/athletes/{athlete id}/nutrition](Athlete-Post-Nutrition)
+* [**PUT** v1/athletes/{athlete id}/nutrition/{nutrition id}](Athlete-Put-Nutrition) 
+* [**DELETE** v1/athletes/{athlete id}/nutrition/{nutrition id}](Athlete-Delete-Nutrition) 
+
 <!-- ## Plans
-* [**GET** {v1/athletes/{athlete id}/applied-plans?date={date}](Athlete-Get-Applied-Plans)
-* [**POST** {v1/athletes/{athlete id}/applied-plans](Athlete-Post-Applied-Plans)
-* [**DELETE** {v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans) -->
+* [**GET** v1/athletes/{athlete id}/applied-plans?date={date}](Athlete-Get-Applied-Plans)
+* [**POST** v1/athletes/{athlete id}/applied-plans](Athlete-Post-Applied-Plans)
+* [**DELETE** v1/athletes/{athlete id}/applied-plans/{applied plan id}](Athlete-Delete-Applied-Plans) -->
 
 ## Workouts
 * [**GET** v2/workouts/{start date}/{end date}](Workouts-Get)
@@ -103,6 +109,12 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * metrics:write
   * [**POST** v1/metrics](Metrics-Create)  
   * [**POST** v2/metrics](v2-Metrics-Create)  
+* nutrition:read
+  * [**GET** {v1/athletes/{athlete id}/nutrition](Athlete-Get-Nutrition)
+* nutrition:write
+  * [**POST** {v1/athletes/{athlete id}/nutrition](Athlete-Post-Nutrition)
+  * [**PUT** {v1/athletes/{athlete id}/nutrition/{nutrition id}](Athlete-Put-Nutrition) 
+  * [**DELETE** {v1/athletes/{athlete id}/nutrition/{nutrition id}](Athlete-Delete-Nutrition) 
 * webhook:read-subscriptions
   * [**GET** v1/webhook/subscriptions](Webhook-Get-Subscriptions)
 * webhook:write-subscriptions

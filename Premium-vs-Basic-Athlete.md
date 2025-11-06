@@ -6,6 +6,9 @@ The following endpoints require the athlete to be premium. If not they will retu
 
 * `v1/metrics/{startDate}/{endDate}`  
 * `v1/metrics/{athleteId}/{startDate}/{endDate}`
+* `v1/athletes/{athleteId}/nutrition?startDate={date}&endDate={date}&pageSize={pageSize}&page={page}`
+* `v1/athletes/{athleteId}/nutrition`
+* `v1/athletes/{athleteId}/nutrition/{nutritionId}`
 * `v2/workouts/{athleteId}/id/{workoutId}/meanmaxes`
 * `v2/workouts/{athleteId}/id/{workoutId}/timeinzones`
 * `v2/workouts/{athleteId}/id/{workoutId}/details`

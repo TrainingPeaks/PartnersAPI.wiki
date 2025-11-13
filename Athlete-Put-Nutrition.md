@@ -51,5 +51,3 @@ Returns: The athlete’s updated nutrition card summary
   "Protein": 55.0
 }
 ```
-
-_Note: This endpoint requires [Premium features](https://github.com/TrainingPeaks/PartnersAPI/wiki/Premium-vs-Basic-Athlete). (Athletes with trial subscription to premium features are excluded.)_

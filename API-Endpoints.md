@@ -54,6 +54,7 @@
 * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
 * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
 * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
+* [**GET** v2/athletes/{athleteId}/strength-workouts](Strength-Workouts-Get)
 
 ## Webhooks `Early Access`
 * [**POST** v1/webhook/subscriptions](Webhook-Create-Subscription)
@@ -137,6 +138,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v2/workouts/{athlete id}/id/{id}/meanmaxes](Workouts-Get-Athlete-Mean-Max-Data)
   * [**GET** v2/workouts/id/{id}/timeinzones](Workouts-Get-Time-in-Zones)
   * [**GET** v2/workouts/{athlete id}/id/{id}/timeinzones](Workouts-Get-Athlete-Time-in-Zones)
+  * [**GET** v2/athletes/{athleteId}/strength-workouts](Strength-Workouts-Get)
 * workouts:wod
   * [**GET** v2/workouts/wod/{date}](Workout-Of-The-Day-Get)
   * [**GET** v2/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
@@ -158,6 +160,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * [**Events**](Event-Object)
 * [**Metrics**](Metrics-Object)
 * [**Workouts**](Workouts-Object)
+* [**Strength Workouts**](Strength-Workouts-Object)
 <!-- * [**Heart Rate Zones**](Heart-Rate-Zones-Object)
 * [**Power Zones**](Power-Zones-Object)
 * [**Speed Zones**](Speed-Zones-Object) -->

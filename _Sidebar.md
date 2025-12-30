@@ -10,6 +10,7 @@
   * [Metrics](Metrics-Object)
   * [Workouts](Workouts-Object)
   * [WorkoutStructure](Workout-Structure-Object)
+  * [Routes](Routes-Object)
 
 * [FAQ](Frequently-Asked-Questions)
 * [Maintenance/Outages](Maintenance-and-Outages)

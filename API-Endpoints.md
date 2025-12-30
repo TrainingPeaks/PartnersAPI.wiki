@@ -67,6 +67,11 @@
 * [**GET** v2/events/{date}](Event-Get-By-Date)
 * [**POST** v2/events](Event-Create)
 
+## Routes
+* [**GET** v2/athlete/{athlete-id}/routes](Routes-Get)
+* [**GET** v2/routes/{route-id}/corrected](Routes-GetCorrected)
+* [**POST** v2/athlete/{athlete-id}/routes](Routes-Post)
+
 <!-- ## Zones
 * [**GET** v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators)
 * [**GET** v1/athletes/{athlete id}/zones/heartrate](Athlete-Get-Heart-Rate-Zones)
@@ -146,6 +151,11 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v2/workouts/id/{id}/details](Workouts-Get-Details)
   * [**GET** v2/workouts/{athlete id}/id/{id}/details](Workouts-Get-Athlete-Details)
   * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
+* routes:read
+  * [**GET** v2/athletes/{athlete-id}/routes](Routes-Get)
+  * [**GET** v2/routes/{route-id}/corrected](Routes-GetCorrected)
+* routes:write
+  * [**POST** v2/athlete/{athlete-id}/routes](Routes-Post)
 <!-- * zones:read
   * [**GET** v1/coach/{coach id}/zones/calculators](Coach-Get-Calculators)
   * [**GET** v1/athletes/{athlete id}/zones/heartrate](Athlete-Get-Heart-Rate-Zones)

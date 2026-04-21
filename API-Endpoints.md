@@ -69,7 +69,6 @@
 
 ## Routes
 * [**GET** v2/athlete/{athlete-id}/routes](Routes-Get)
-* [**GET** v2/routes/{route-id}/corrected](Routes-GetCorrected)
 * [**POST** v2/athlete/{athlete-id}/routes](Routes-Post)
 
 <!-- ## Zones

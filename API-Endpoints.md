@@ -152,7 +152,6 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**POST** v2/workouts/{athleteId}/id/{workoutId}/comment](Post-Workout-Comment-Create)
 * routes:read
   * [**GET** v2/athletes/{athlete-id}/routes](Routes-Get)
-  * [**GET** v2/routes/{route-id}/corrected](Routes-GetCorrected)
 * routes:write
   * [**POST** v2/athlete/{athlete-id}/routes](Routes-Post)
 <!-- * zones:read

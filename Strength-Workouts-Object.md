@@ -116,7 +116,7 @@ Example:
 |-------------------|--------|-------|--------------------|
 | Title             | string |  | nullable
 | VideoUrl          | string |  | nullable
-| Instructions      | string | | | nullable
+| Instructions      | string |  | nullable  |
 
 ### Prescriptions - Sets 
 | Property        | Type   | Units | Notes |

@@ -106,17 +106,17 @@ Example:
 ### Blocks
 | Property          | Type   | Units | Notes                                               |
 |-------------------|--------|-------|-----------------------------------------------------|
-| Title             | string |  |
-| BlockType         | string |  | WarmUp, SingleExercise, Superset, Circuit, CoolDown |
+| Title             | string |  | nullable
+| BlockType         | string |  | nullable. Existing values: WarmUp, SingleExercise, Superset, Circuit, CoolDown |
 | IsComplete        | bool   | |                                                     |
 | CompliancePercent | float  | |                                                     |
 
 ### Prescriptions - Exercise
 | Property          | Type   | Units | Notes |
 |-------------------|--------|-------|--------------------|
-| Title             | string |  |
-| VideoUrl          | string |  |
-| Instructions      | string | | |
+| Title             | string |  | nullable
+| VideoUrl          | string |  | nullable
+| Instructions      | string | | | nullable
 
 ### Prescriptions - Sets 
 | Property        | Type   | Units | Notes |

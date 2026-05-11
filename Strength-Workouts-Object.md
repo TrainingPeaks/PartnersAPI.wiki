@@ -126,12 +126,12 @@ Example:
 ### Prescriptions - Sets - Parameter Values
 | Property        | Type   | Units | Notes |
 |-----------------|--------|-------|--------------------|
-| Parameter       | string |  | WeightLb, WeightKg, WeightPerSideLb, WeightPerSideKg, WeightPercentage, Reps,RepsPerSide, Duration, DistanceMeters, DistanceKm, DistanceFt, DistanceYd, DistanceMiles, HeightIn, HeightFt, HeightCm, HeightM, RPE, Cals, VelocityMetersPerSec, Watts
-| PrescribedValue | string |  |
-| ExecutedValue   | string | | |
+| Parameter       | string |  | nullable. Existing values: WeightLb, WeightKg, WeightPerSideLb, WeightPerSideKg, WeightPercentage, Reps,RepsPerSide, Duration, DistanceMeters, DistanceKm, DistanceFt, DistanceYd, DistanceMiles, HeightIn, HeightFt, HeightCm, HeightM, RPE, Cals, VelocityMetersPerSec, Watts
+| PrescribedValue | string |  | nullable
+| ExecutedValue   | string |  | nullable |
 
 ### Additional Properties For Premium Athletes
 | Property | Type | Units | Notes |
 |-------|------|-------|--------------------|
-| Feel | int | scale of 0 to 10 | 1:strong - 3 - 5:normal - 7 - 9:weak |
-| Rpe | int | Rated perceived exertion scale scale of 1 to 10| |
+| Feel | int | scale of 0 to 10 | nullable. Existing values: 1:strong - 3 - 5:normal - 7 - 9:weak |
+| Rpe | int | Rated perceived exertion scale scale of 1 to 10| nullable |

@@ -6,6 +6,9 @@
 * [**GET** v1/athlete/profile/zones](Athlete-Get-Zones) <!-- `Deprecated` -->
 * [**GET** v1/athlete/profile/zones/{zone type}](Athlete-Get-Zones-by-Type) <!-- `Deprecated` -->
 
+## Availability
+* [**GET** v1/athletes/{athleteId:int}/availability](Athlete-Get-Availability)
+
 ## Coaches
 * [**GET** v1/coach/athletes](Coach-Get-Athletes)
 * [**GET** v1/coach/athletes/{athleteId:int}/zones](Coach-Get-Athlete-Zones) <!-- `Deprecated` -->
@@ -93,6 +96,8 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**GET** v1/athlete/profile](Athlete-Get-profile)
   * [**GET** v1/athlete/profile/zones](Athlete-Get-Zones) <!-- `Deprecated` -->
   * [**GET** v1/athlete/profile/zones/{zone type}](Athlete-Get-Zones-by-Type) <!-- `Deprecated` -->
+* athlete-availability:read
+  * [**GET** v1/athletes/{athleteId:int}/availability](Athlete-Get-Availability)
 * coach:athletes
   * [**GET** v1/coach/athletes](Coach-Get-Athletes)
   * [**GET** v1/coach/athletes/{athleteId:int}/zones](Coach-Get-Athlete-Zones) <!-- `Deprecated` -->

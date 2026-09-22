@@ -17,6 +17,7 @@
 
 ## File
 * [**POST** v3/file](File-Upload)
+* [**POST** v4/file](V4-File-Upload)
 
 ## Metrics
 * [**GET** v2/metrics/{start date}/{end date}](v2-Metrics-Get-By-Date-Range)

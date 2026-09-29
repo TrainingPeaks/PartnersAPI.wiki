@@ -51,7 +51,7 @@ Example:
 | PreActivityComment | string | |
 | StartTime | datetime | Date/Time, local time | |
 | StartTimePlanned | datetime | Date/Time, local time | |
-| Structure | json string | [Workout Structure Object](Workout-Structure-Object) | Used only for POST/PUT method. This will be empty for GET methods. To get structure, refer to [this section in FAQ](https://github.com/TrainingPeaks/PartnersAPI/wiki/Frequently-Asked-Questions#how-to-get-structured-workout-for-the-planned-workouts) |
+| Structure | json string | [Workout Structure Object](Workout-Structure-Object) | Used for GET/POST/PUT method |
 | Title | string | | Max of 500 characters |
 | TotalTime | float | decimal hours | |
 | TotalTimePlanned | float | decimal hours | |

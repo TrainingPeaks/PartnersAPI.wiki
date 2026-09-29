@@ -45,6 +45,7 @@
 * [**GET** v2/workouts/{athlete id}/changed?date={date}](Workouts-Get-Changed-For-Athlete)
 * [**GET** v2/workouts/wod/{date}](Workout-Of-The-Day-Get)
 * [**GET** v2/workouts/wod/file/{workout id}/?format={file format}](Workout-Of-The-Day-Structured-Workout-File)
+* [**GET** v2/workouts/plan](Planned-Workouts-Get)
 * [**POST** v2/workouts/plan](Workouts-Create)
 * [**PUT** v2/workouts/plan/{id}](Workouts-Update)
 * [**GET** v2/workouts/id/{id}](Workouts-Get-By-Id)
@@ -133,6 +134,7 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
   * [**PUT** v1/webhook/subscriptions/{subscription-id}](Webhook-Update-Subscription)
   * [**DELETE** v1/webhook/subscriptions/{subscription-id}](Webhook-Delete-Subscription)
 * workouts:plan
+  * [**GET** v2/workouts/plan](Planned-Workouts-Get)
   * [**POST** v2/workouts/plan](Workouts-Create)
   * [**PUT** v2/workouts/plan/{id}](Workouts-Update)
   * [**DELETE** v2/workouts/id/{id}](Workouts-Delete)

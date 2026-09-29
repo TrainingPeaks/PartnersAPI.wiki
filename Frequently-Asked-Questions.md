@@ -28,9 +28,7 @@
 > Please refer to [this Help page](https://help.trainingpeaks.com/hc/en-us/articles/204072334-Connect-with-your-Coach)
 
 ### How to get structured workout for the planned workouts?
-> Getting a structured workout for a planned workout is a 2 steps process.
-> 1. Get upcoming workout using [WOD endpoint](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-Get). This will give most of the information about the planned workout, except for structured workout. Returning object is based on [workout object](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workouts-Object).  In the response array, you fill find WorkoutFileFormats property. Based on the type of workouts, this will be dynamically generated. Current options for WorkoutFileFormats are fit, erg, mrc, zwo, and json.
-> 2. Based on the file format, and workout id, call [get workout file](https://github.com/TrainingPeaks/PartnersAPI/wiki/Workout-Of-The-Day-Structured-Workout-File). This will only contain the structured workout in requested format.
+> * [**GET** v2/workouts/plan](Planned-Workouts-Get)
 
 ### Workout structure overrides planned distance, duration, and TSS
 > When you POST or PUT a workout with a `structure` value, we will compute planned distance, duration, and TSS from the sum of the structure steps, if sufficient data is available. These computed values from structure will override the original values in the distance, duration, and TSS fields.

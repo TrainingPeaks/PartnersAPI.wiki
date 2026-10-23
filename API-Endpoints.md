@@ -9,6 +9,13 @@
 ## Availability
 * [**GET** v1/athletes/{athleteId:int}/availability](Athlete-Get-Availability)
 
+## Calendar Notes
+* [**GET** v1/athletes/{athleteId:int}/notes](Athlete-Get-Calendar-Notes)
+* [**GET** v1/athletes/{athleteId:int}/notes/{noteId:int}](Athlete-Get-Calendar-Note-By-Id)
+* [**POST** v1/athletes/{athleteId:int}/notes](Athlete-Create-Calendar-Note)
+* [**PUT** v1/athletes/{athleteId:int}/notes/{noteId:int}](Athlete-Update-Calendar-Note)
+* [**DELETE** v1/athletes/{athleteId:int}/notes/{noteId:int}](Athlete-Delete-Calendar-Note)
+
 ## Coaches
 * [**GET** v1/coach/athletes](Coach-Get-Athletes)
 * [**GET** v1/coach/athletes/{athleteId:int}/zones](Coach-Get-Athlete-Zones) <!-- `Deprecated` -->
@@ -121,6 +128,13 @@ Note: Scopes are not inclusive. For example `workouts:details` does not imply or
 * metrics:write
   * [**POST** v1/metrics](Metrics-Create)  
   * [**POST** v2/metrics](v2-Metrics-Create)  
+* notes:read
+  * [**GET** v1/athletes/{athleteId:int}/notes](Athlete-Get-Calendar-Notes)
+  * [**GET** v1/athletes/{athleteId:int}/notes/{noteId:int}](Athlete-Get-Calendar-Note-By-Id)
+* notes:write
+  * [**POST** v1/athletes/{athleteId:int}/notes](Athlete-Create-Calendar-Note)
+  * [**PUT** v1/athletes/{athleteId:int}/notes/{noteId:int}](Athlete-Update-Calendar-Note)
+  * [**DELETE** v1/athletes/{athleteId:int}/notes/{noteId:int}](Athlete-Delete-Calendar-Note)
 * nutrition:read
   * [**GET** {v1/athletes/{athlete id}/nutrition](Athlete-Get-Nutrition)
 * nutrition:write
